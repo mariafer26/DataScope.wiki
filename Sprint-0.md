@@ -130,7 +130,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 #### 2. Wiz.AI – Chat with your data
 
-- **URL:** [https://www.wiz.ai)
+- **URL:** [https://www.wiz.ai](https://www.wiz.ai)
 - **Pantallas de la aplicación:**
 
   
