@@ -86,7 +86,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
   ![ChatGPT Code Interpreter](https://github.com/user-attachments/assets/8742af35-1ec6-489e-98be-8ea204583511)
 
 - **Descripción:**  
-  Esta función de ChatGPT permite a los usuarios cargar archivos `.csv` o `.xlsx` y realizar preguntas en lenguaje natural para obtener análisis automáticos, gráficos o cálculos complejos. Utiliza modelos avanzados de lenguaje para interpretar la intención del usuario y generar respuestas útiles basadas en los datos cargados.
+  Esta función de ChatGPT permite a los usuarios cargar archivos .csv o .xlsx y realizar preguntas en lenguaje natural para obtener análisis automáticos, gráficos o cálculos complejos. Utiliza modelos avanzados de lenguaje para interpretar la intención del usuario y generar respuestas útiles basadas en los datos cargados.
 
 - **Diferencia principal con el proyecto a desarrollar:**  
-  Requiere una **cuenta paga (ChatGPT Plus)** y **no permite la conexión directa a bases de datos relacionales**. En contraste, el proyecto propuesto está enfocado en **democratizar el acceso gratuito** a estas funcionalidades, especialmente para usuarios de **pymes y fundaciones**, con **conexión directa a sus fuentes de datos** propias.
+  Requiere una cuenta paga (ChatGPT Plus) y no permite la conexión directa a bases de datos relacionales. En contraste, el proyecto propuesto está enfocado en democratizar el acceso gratuito a estas funcionalidades, especialmente para usuarios de pymes y fundaciones, con conexión directa a sus fuentes de datos propias.
