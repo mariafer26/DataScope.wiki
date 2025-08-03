@@ -53,7 +53,7 @@
 | Término                  | Definición                                                                 |
 |--------------------------|---------------------------------------------------------------------------|
 | (acá escribes el término)| (acá la def)  |
-| Bases de datos relacionales |  |
+| Bases de datos relacionales |Estructuras organizadas de datos donde la información se almacena en tablas relacionadas entre sí mediante claves primarias y foráneas. Utilizan SQL (Structured Query Language) para su gestión.  |
 |  |  |
 |  |  |
 |  |  |
