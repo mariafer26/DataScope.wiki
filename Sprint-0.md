@@ -112,13 +112,12 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 #### 2. Wiz.AI – Chat with your data
 
 - **URL:** [https://www.wiz.ai)
-- **Pantallas de la aplicación:**
+### Pantallas de la aplicación
 
-  
-<img width="1435" height="698" alt="image" src="https://github.com/user-attachments/assets/e675235e-1a0f-48d3-b206-206b7462760e" />
-<img width="1435" height="588" alt="image" src="https://github.com/user-attachments/assets/422edc60-6489-40d5-9b52-b6ddb1665651" />
-<img width="1427" height="611" alt="image" src="https://github.com/user-attachments/assets/35e25101-0774-40cd-bccd-22e4de1acfe3" />
-<img width="1414" height="723" alt="image" src="https://github.com/user-attachments/assets/20fd116c-b5e4-4da1-a522-b8d036aba8da" />
+![](https://github.com/user-attachments/assets/e675235e-1a0f-48d3-b206-206b7462760e)
+![](https://github.com/user-attachments/assets/422edc60-6489-40d5-9b52-b6ddb1665651)
+![](https://github.com/user-attachments/assets/35e25101-0774-40cd-bccd-22e4de1acfe3)
+![](https://github.com/user-attachments/assets/20fd116c-b5e4-4da1-a522-b8d036aba8da)
 
 
 - **Descripción:**  
