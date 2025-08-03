@@ -174,12 +174,12 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 ## 4. Diseño de la arquitectura
 ### 4.1 Alcance
 
-El MVP se enfocará en implementar el núcleo funcional de la solución: permitir que los usuarios carguen sus datos (archivos `.csv` o bases de datos relacionales) y realicen consultas en lenguaje natural para obtener respuestas automáticas en formato tabular o gráfico.
+El MVP se enfocará en implementar el núcleo funcional de la solución: permitir que los usuarios carguen sus datos (archivos .csv o bases de datos relacionales) y realicen consultas en lenguaje natural para obtener respuestas automáticas en formato tabular o gráfico.
 
 Dentro del alcance del MVP se incluyen las siguientes funcionalidades:
 
 - Registro, inicio de sesión y gestión básica de roles.
-- Carga de archivos `.csv` o `.xlsx` y conexión a bases de datos externas (PostgreSQL, MySQL, SQLite).
+- Carga de archivos .csv o .xlsx y conexión a bases de datos externas (PostgreSQL, MySQL, SQLite).
 - Validación de estructuras tabulares para asegurar la legibilidad de los datos.
 - Selección de tablas específicas dentro de bases de datos con múltiples tablas.
 - Procesamiento de preguntas escritas en lenguaje natural.
