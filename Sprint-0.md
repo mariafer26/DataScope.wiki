@@ -20,12 +20,12 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 
 ### 1.2 Personas y Roles
-Santiago -> Diseñador de Producto
-Felipe Castro Jaimes -> Scrum Master
-Alberto -> Arquitecto
-Andrés -> Tester
-Maria Fernanda -> Programador
-Juan -> Programador
+- Felipe Castro Jaimes -> Scrum Master
+- Santiago -> Diseñador de Producto
+- Alberto -> Arquitecto
+- Andrés -> Tester
+- Maria Fernanda Álvarez -> Programador
+- Juan -> Programador
 
 
 
