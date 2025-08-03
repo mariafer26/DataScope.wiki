@@ -72,4 +72,6 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 | Fundaciones sin ánimo de lucro | Organizaciones cuyo objetivo principal no es obtener ganancias económicas, sino generar impacto social, ambiental o cultural, y que muchas veces carecen de recursos técnicos. |
 ---
 
+## 2. Segunda Sección
+### 2.1 Requisitos funcionales
   
