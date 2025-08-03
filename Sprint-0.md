@@ -164,4 +164,4 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 - **Diferencia principal con el proyecto a desarrollar:**  
   Más orientada a perfiles técnicos y científicos de datos. La solución planteada es más simple y orientada a usuarios sin conocimientos técnicos.
 
-
+## 3. Tercera Sección
