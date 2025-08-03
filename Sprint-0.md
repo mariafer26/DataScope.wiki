@@ -109,23 +109,6 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 - **Diferencia principal con el proyecto a desarrollar:**  
   Enfocada en clientes corporativos, con precios elevados. Nuestra solución está pensada para fundaciones y pymes con menos recursos.
 
-#### 2. Wiz.AI – Chat with your data
-
-- **URL:** [https://www.wiz.ai)
-### Pantallas de la aplicación
-
-![](https://github.com/user-attachments/assets/e675235e-1a0f-48d3-b206-206b7462760e)
-![](https://github.com/user-attachments/assets/422edc60-6489-40d5-9b52-b6ddb1665651)
-![](https://github.com/user-attachments/assets/35e25101-0774-40cd-bccd-22e4de1acfe3)
-![](https://github.com/user-attachments/assets/20fd116c-b5e4-4da1-a522-b8d036aba8da)
-
-
-- **Descripción:**  
-  Plataforma que permite hacer preguntas en lenguaje natural sobre propios archivos o bases de datos, con visualización de respuestas y exportación.
-
-- **Diferencia principal con el proyecto a desarrollar:**  
-  Enfocada en clientes corporativos, con precios elevados. Nuestra solución está pensada para fundaciones y pymes con menos recursos.
-
 
 #### 2. Wiz.AI – Chat with your data
 
