@@ -58,7 +58,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 ---
 
-## 2. Glosario de Términos
+## 1.5. Glosario de Términos
 
 | Término                  | Definición                                                                 |
 |--------------------------|---------------------------------------------------------------------------|
