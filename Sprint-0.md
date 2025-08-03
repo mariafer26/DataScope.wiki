@@ -77,7 +77,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 
 ### 2.2 Exploración antecedentes
-1. **ChatGPT + Code Interpreter (Advanced Data Analysis):
+1. ChatGPT + Code Interpreter (Advanced Data Analysis):
 
 
   
