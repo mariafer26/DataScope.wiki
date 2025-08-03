@@ -12,12 +12,21 @@
 ---
 
 ## 1. Primera Sección
+### 1.1 Descripción del Problema y Solución Propuesta
+Organizaciones como PYMEs, fundaciones, instituciones educativas e incluso empresas de alto nivel suelen manejar grandes cantidades de datos estructurados (bases de datos relacionales, hojas de cálculo, etc). Sin embargo, no cuentan con conocimientos técnicos o personal especializado para analizarlos.Se desaprovecha información valiosa que podría mejorar sus decisiones y operaciones. Además no cuentan con herramientas que traduzcan datos complejos en insights claros y útiles. Por ejemplo, una base de datos de facturación no es analizada, por lo tanto, no se identifican patrones como el mejor día de ventas, la categoría más rentable o las fechas de baja actividad.
 
-### 1.1 Descripción del Problema
-
+Nuestra solución se basa en una aplicación web desarrollada con Django y Bootstrap, que permita conectarse a bases de datos relacionales o cargar hojas de cálculo y plantear preguntas en lenguaje natural. Se usará un modelo de lenguaje natural (LLM) que traduzca esas preguntas a SQL y al ejecutar la consulta en lenguaje natural, la app permitirá al usuario observar y analizar items como: tablas de resultados, estadísticas automáticas y gráficos visuales e intuitivo.
+Esta solución nos permite “hablar con los datos” y “hacer algo con ellos” sin necesidad de ser experto en SQL, Excel avanzado o contratar un analista para obtener estos resultados.
 
 
 ### 1.2 Personas y Roles
+Santiago -> Diseñador de Producto
+Felipe Castro Jaimes -> Scrum Master
+Alberto -> Arquitecto
+Andrés -> Tester
+Maria Fernanda -> Programador
+Juan -> Programador
+
 
 
 ---
