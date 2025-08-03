@@ -148,7 +148,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 #### 3. YDataAI (Data Chatbot)
 
-- **URL:** [https://ydata.ai]
+- **URL:** [https://ydata.ai](https://ydata.ai)
 - **Pantallas de la aplicación:**
 <img width="1529" height="546" alt="image" src="https://github.com/user-attachments/assets/afe834ac-ad01-46bd-bd97-276ab24f0e11" />
 <img width="1220" height="746" alt="image" src="https://github.com/user-attachments/assets/b6dc689a-9c8d-4ba4-a14b-4e6dcf57b20b" />
