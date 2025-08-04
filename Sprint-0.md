@@ -22,6 +22,14 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 
 
 ### 1.2 Personas y Roles
+| Nombre Completo        | Correo Institucional         | Rol                   |
+|------------------------|------------------------------|------------------------|
+| Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project ManagerOwne   |
+| Maria Fernanda Álvarez |                              | Desarrollador         |
+| Alberto                |                              | Arquitecto de Software|
+| Santiago               |                              | Diseñador de Producto |
+| Juan Esteban           |                              | Desarrollador         |
+| Andrés Alarcon         |                              | Tester                |
 
 
 ---
