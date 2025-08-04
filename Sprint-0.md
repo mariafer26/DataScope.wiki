@@ -14,6 +14,10 @@
 ## 1. Primera Sección
 
 ### 1.1 Descripción del Problema
+Organizaciones como PYMEs, fundaciones e instituciones educativas suelen manejar grandes cantidades de datos estructurados (bases de datos relacionales, hojas de cálculo). Sin embargo, no cuentan con conocimientos técnicos o personal especializado para analizarlos ni tienen herramientas que traduzcan datos complejos en insights claros y útiles. Debido a esto se desaprovecha información valiosa que podría mejorar sus decisiones y operaciones. Inclusive, según 'Datta Ladder' el 45% de los clientes potenciales se filtran como clientes malos ocasionando así, pérdida de oportunidades y reducción de la eficiencia operativa y productiva.
+
+Nuestra solución es una aplicación web desarrollada con Django y Bootstrap, que permita conectarse a bases de datos relacionales o cargar hojas de cálculo, en base a esta plantear preguntas en lenguaje natural (ej. “¿Cuál fue el mes con más ventas?”). Luego usar un modelo de lenguaje natural (LLM) que traduzca esas preguntas a SQL, para finalmente ejecutar la consulta y mostrar: Tablas de resultados, estadísticas automáticas y Gráficos visuales e intuitivos.
+Esta solución nos permite “hablar con los datos” y “hacer algo con ellos” sin necesidad de ser experto en consultas SQL, Excel avanzado o contratar un analista.
 
 
 
