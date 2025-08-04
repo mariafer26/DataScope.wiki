@@ -189,3 +189,14 @@ El usuario puede:
 | FR21   | Registro de logs de actividad               | Could               |
 | FR22   | Interfaz responsiva                         | Could               |
 | FR23   | Cambiar fuente de datos activa              | Should              |
+
+
+
+## 3. User Story Mapping y Backlog del Producto
+### 3.1. Story Mapping
+
+### 3.2. Backlog
+[Github Projects Backlog - DataScope](https://github.com/users/mariafer26/projects/4)
+
+### 3.3. Sprint 1 Planning
+[Github Projects Backlog View List - DataScope](https://github.com/users/mariafer26/projects/4/views/3)
