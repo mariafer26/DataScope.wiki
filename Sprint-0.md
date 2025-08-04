@@ -2,7 +2,7 @@
 
 ##  Tabla de Contenidos
 
-1. [Primera Sección](#1-primera-sección)  
+1. [Generalidades del proyecto](#1-generalidades-del-proyecto)  
    1.1 [Descripción del Problema](#11-descripción-del-problema)  
    1.2 [Personas y Roles](#12-personas-y-roles)  
    1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
@@ -14,7 +14,7 @@
 
 ---
 
-## 1. Primera Sección
+## 1. Generalidades del proyecto
 
 ### 1.1 Descripción del Problema
 Organizaciones como PYMEs, fundaciones e instituciones educativas suelen manejar grandes cantidades de datos estructurados (bases de datos relacionales, hojas de cálculo). Sin embargo, no cuentan con conocimientos técnicos o personal especializado para analizarlos ni tienen herramientas que traduzcan datos complejos en insights claros y útiles. Debido a esto se desaprovecha información valiosa que podría mejorar sus decisiones y operaciones. Inclusive, según 'Datta Ladder' el 45% de los clientes potenciales se filtran como clientes malos ocasionando así, pérdida de oportunidades y reducción de la eficiencia operativa y productiva.
@@ -159,7 +159,7 @@ El usuario puede:
 ---
 
  
-## 2.Determinación de necesidades
+## 2. Determinación de necesidades
 ### 2.1. Requisitos Funcionales
 | Código | Requisito Funcional                         | Prioridad (MoSCoW) |
 |--------|---------------------------------------------|---------------------|
