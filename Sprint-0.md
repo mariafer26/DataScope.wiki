@@ -45,7 +45,87 @@
 
 ### 1.4 Descripción del Proceso de Interacción
 
+#### **Usuario estándar**
+**Objetivo:** Consultar y analizar sus propios datos de manera sencilla.
 
+
+#### **Flujo de interacción:**
+#### 1. Registro o inicio de sesión
+
+* El usuario accede a la pagina principal.
+
+* Se registra con nombre, correo y contraseña.
+
+* Luego inicia sesión con su correo y contraseña.
+
+#### 2. Carga o conexión de datos
+
+El usuario elige entre:
+
+* Subir un archivo .csv o .xlsx.
+
+* Conectar a una base de datos externa (PostgreSQL, MySQL, SQLite).
+
+* El sistema valida el archivo o la base conectada.
+
+* El usuario selecciona una tabla si hay múltiples disponibles.
+
+#### 3. Consulta en lenguaje natural
+
+* El usuario escribe una pregunta como: “¿Cuál fue el mes con más ventas?”.
+
+* El sistema interpreta la pregunta.
+
+* Se genera una consulta SQL automáticamente.
+
+* Se ejecuta la consulta y se muestra el resultado.
+
+#### 4. Visualización y análisis
+
+* El sistema sugiere un gráfico si la consulta lo permite.
+
+* El usuario puede cambiar el tipo de gráfico.
+
+* Se muestran métricas comunes: media, mediana, máximo, mínimo.
+
+#### 5. Acciones adicionales
+
+El usuario puede:
+
+* Exportar el resultado en PDF.
+
+* Guardar la consulta como favorita.
+
+* Consultar el historial de preguntas realizadas.
+
+#### **Administrador**
+**Objetivo:** Supervisar y administrar el sistema y a los usuarios.
+
+
+#### **Flujo de interacción:**
+#### 1. Registro o inicio de sesión
+
+* El usuario accede a la pagina principal.
+
+* Se registra con nombre, correo y contraseña.
+
+* Luego inicia sesión con su correo y contraseña.
+
+#### 2. Gestión de usuarios
+
+* Visualiza la lista de usuarios registrados.
+
+* Crea, edita o elimina cuentas.
+
+* Asigna roles a los nuevos usuarios.
+
+#### 3. Supervisión de datos
+
+* Accede a todas las bases de datos, archivos y consultas del sistema.
+
+#### 4. Consultas y análisis
+
+* Puede usar también la funcionalidad de análisis, igual que el usuario estándar.
 
 ---
 
