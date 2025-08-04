@@ -161,28 +161,28 @@ El usuario puede:
  
 ## 2.Determinación de necesidades
 ### 2.1. Requisitos Funcionales
-| Código | Requisito Funcional                         |
-|--------|---------------------------------------------|
-| FR1    | Registro de usuarios                        |
-| FR2    | Inicio de sesión de usuario                 |
-| FR3    | Recuperación de contraseña                  |
-| FR4    | Gestión de roles de usuario                 |
-| FR5    | Sesión persistente                          |
-| FR6    | Subida de archivos .csv o .xlsx             |
-| FR7    | Conexión a base de datos relacional         |
-| FR8    | Validación de estructura tabular            |
-| FR9    | Selección de tablas específicas             |
-| FR10   | Preguntas en lenguaje natural               |
-| FR11   | Conversión a SQL                            |
-| FR12   | Mostrar respuesta al usuario                |
-| FR13   | Manejo de errores NLP                       |
-| FR14   | Historial de preguntas y respuestas         |
-| FR15   | Generación automática de gráficos           |
-| FR16   | Selección del tipo de gráfico               |
-| FR17   | Métricas básicas automáticas                |
-| FR18   | Exportación a PDF                           |
-| FR19   | Guardar análisis favoritos                  |
-| FR20   | Seguridad de datos de usuario               |
-| FR21   | Registro de logs de actividad               |
-| FR22   | Interfaz responsiva                         |
-| FR23   | Cambiar fuente de datos activa              |
+| Código | Requisito Funcional                         | Prioridad (MoSCoW) |
+|--------|---------------------------------------------|---------------------|
+| FR1    | Registro de usuarios                        | Must                |
+| FR2    | Inicio de sesión de usuario                 | Must                |
+| FR3    | Recuperación de contraseña                  | Should              |
+| FR4    | Gestión de roles de usuario                 | Should              |
+| FR5    | Sesión persistente                          | Must                |
+| FR6    | Subida de archivos .csv o .xlsx             | Must                |
+| FR7    | Conexión a base de datos relacional         | Must                |
+| FR8    | Validación de estructura tabular            | Must                |
+| FR9    | Selección de tablas específicas             | Must                |
+| FR10   | Preguntas en lenguaje natural               | Must                |
+| FR11   | Conversión a SQL                            | Must                |
+| FR12   | Mostrar respuesta al usuario                | Must                |
+| FR13   | Manejo de errores NLP                       | Should              |
+| FR14   | Historial de preguntas y respuestas         | Could               |
+| FR15   | Generación automática de gráficos           | Must                |
+| FR16   | Selección del tipo de gráfico               | Should              |
+| FR17   | Métricas básicas automáticas                | Must                |
+| FR18   | Exportación a PDF                           | Could               |
+| FR19   | Guardar análisis favoritos                  | Could               |
+| FR20   | Seguridad de datos de usuario               | Must                |
+| FR21   | Registro de logs de actividad               | Should              |
+| FR22   | Interfaz responsiva                         | Must                |
+| FR23   | Cambiar fuente de datos activa              | Could               |
