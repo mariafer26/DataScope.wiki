@@ -161,28 +161,31 @@ El usuario puede:
  
 ## 2. Determinación de necesidades
 ### 2.1. Requisitos Funcionales
+- Técnica usada para la construcción de la prioridad de cada requisito -> 'MoSCoW'
+- Participa: Todos los integrades mediante proposición y análisis de validéz de cada requisito (Vía WhatsApp).
+
 | Código | Requisito Funcional                         | Prioridad (MoSCoW) |
 |--------|---------------------------------------------|---------------------|
 | FR1    | Registro de usuarios                        | Must                |
 | FR2    | Inicio de sesión de usuario                 | Must                |
 | FR3    | Recuperación de contraseña                  | Should              |
-| FR4    | Gestión de roles de usuario                 | Should              |
-| FR5    | Sesión persistente                          | Must                |
+| FR4    | Gestión de roles de usuario                 | Could               |
+| FR5    | Sesión persistente                          | Could               |
 | FR6    | Subida de archivos .csv o .xlsx             | Must                |
-| FR7    | Conexión a base de datos relacional         | Must                |
+| FR7    | Conexión a base de datos relacional         | Should              |
 | FR8    | Validación de estructura tabular            | Must                |
-| FR9    | Selección de tablas específicas             | Must                |
+| FR9    | Selección de tablas específicas             | Could               |
 | FR10   | Preguntas en lenguaje natural               | Must                |
 | FR11   | Conversión a SQL                            | Must                |
 | FR12   | Mostrar respuesta al usuario                | Must                |
 | FR13   | Manejo de errores NLP                       | Should              |
-| FR14   | Historial de preguntas y respuestas         | Could               |
-| FR15   | Generación automática de gráficos           | Must                |
+| FR14   | Historial de preguntas y respuestas         | Should              |
+| FR15   | Generación automática de gráficos           | Should              |
 | FR16   | Selección del tipo de gráfico               | Should              |
 | FR17   | Métricas básicas automáticas                | Must                |
 | FR18   | Exportación a PDF                           | Could               |
-| FR19   | Guardar análisis favoritos                  | Could               |
+| FR19   | Guardar análisis favoritos                  | Should              |
 | FR20   | Seguridad de datos de usuario               | Must                |
-| FR21   | Registro de logs de actividad               | Should              |
-| FR22   | Interfaz responsiva                         | Must                |
-| FR23   | Cambiar fuente de datos activa              | Could               |
+| FR21   | Registro de logs de actividad               | Could               |
+| FR22   | Interfaz responsiva                         | Could               |
+| FR23   | Cambiar fuente de datos activa              | Should              |
