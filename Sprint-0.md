@@ -45,7 +45,7 @@
 
 ### 1.4 Descripción del Proceso de Interacción
 
-#### **Usuario estándar**
+### **Usuario estándar**
 **Objetivo:** Consultar y analizar sus propios datos de manera sencilla.
 
 
@@ -98,7 +98,7 @@ El usuario puede:
 
 * Consultar el historial de preguntas realizadas.
 
-#### **Administrador**
+### **Administrador**
 **Objetivo:** Supervisar y administrar el sistema y a los usuarios.
 
 
