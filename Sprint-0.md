@@ -41,7 +41,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 | Nombre Completo        | Correo Institucional         | Rol                   |
 |------------------------|------------------------------|------------------------|
 | Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project ManagerOwne   |
-| Maria Fernanda Álvarez |                              | Desarrollador         |
+| Maria Fernanda Álvarez | mfalvarezm@eafit.edu.co      | Desarrollador         |
 | Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Arquitecto de Software|
 | Santiago               |                              | Diseñador de Producto |
 | Juan Esteban           | jebarriost@eafit.edu.co                             | Desarrollador         |
@@ -424,7 +424,7 @@ All application data is stored in a **relational database system** such as **Pos
 ### Validación con el usuario
 Usuario evaluador: Enrique
 
-Fecha de prueba: 02/08/2005
+Fecha de prueba: 02/08/2025
 
 Método: Demostración presencial / remota 
 
