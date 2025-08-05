@@ -167,7 +167,7 @@ El usuario puede:
 | Query data | A request made to a database or file to extract specific information. It can be done using structured language like SQL or through natural language using AI. |
 | Data specialists | Professionals with technical knowledge in data analysis, management, and visualization. This includes profiles such as data analysts, data engineers, and data scientists.|
 |Artificial Intelligence (AI) |Field of computer science that seeks to develop systems capable of performing tasks that normally require human intelligence, such as interpreting natural language or making inferences. |
-| PYMES |Acronym for Small and Medium-Sized Enterprises. These are organizations with a limited number of employees and revenue, and represent a large portion of the productive sector. |
+| SMEs |Acronym for Small and Medium-Sized Enterprises. These are organizations with a limited number of employees and revenue, and represent a large portion of the productive sector. |
 | Non-profit foundations | Organizations whose primary objective is not economic profit, but rather social, environmental, or cultural impact, and which often lack technical resources. |
 
 ---
