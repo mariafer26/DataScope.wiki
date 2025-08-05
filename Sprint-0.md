@@ -13,7 +13,9 @@
    2.2 [Exploración de antecedentes](#22-exploración-de-antecedentes)
 3. [User Story Mapping y Backlog del Producto](#3-User-Story-Mapping-y-Backlog-del-Producto)  
    3.1 [Story Mapping](#31-story-mapping)  
-   3.2 [Backlog](#32-backlog)
+   3.2 [Backlog](#32-backlog)   
+   3.3 [Story Mapping](#31-story-mapping)  
+   3.2 [Sprint 1 Planning](#33-Sprint-1-Planning)
 
 ---
 
@@ -193,7 +195,10 @@ El usuario puede:
 | FR22   | Interfaz responsiva                         | Could               |
 | FR23   | Cambiar fuente de datos activa              | Should              |
 
+---
+### 2.2 Exploración de antecedentes
 
+---
 
 ## 3. User Story Mapping y Backlog del Producto
 ### 3.1. Story Mapping
