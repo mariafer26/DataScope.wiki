@@ -236,8 +236,10 @@ El usuario puede:
 <img width="1261" height="754" alt="image" src="https://github.com/user-attachments/assets/e1ebf2de-6113-45c8-a6d4-08108328c69f" />
 <img width="1564" height="561" alt="image" src="https://github.com/user-attachments/assets/82763365-0236-4a8a-8d89-389e0e52a8bc" />
 <img width="1278" height="758" alt="image" src="https://github.com/user-attachments/assets/792eb54b-5435-4d97-9457-c70762c69a55" />
+
 - **Descripción:**  
  Plataforma que ofrece asistentes de datos con IA para explorar conjuntos de datos, construir pipelines y realizar análisis exploratorios.
+
 - **Diferencia principal con el proyecto a desarrollar:**  
   Más orientada a perfiles técnicos y científicos de datos. La solución planteada es más simple y orientada a usuarios sin conocimientos técnicos.
 
