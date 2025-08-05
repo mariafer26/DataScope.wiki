@@ -220,6 +220,7 @@ El usuario puede:
 <img width="1435" height="588" alt="image" src="https://github.com/user-attachments/assets/422edc60-6489-40d5-9b52-b6ddb1665651" />
 <img width="1427" height="611" alt="image" src="https://github.com/user-attachments/assets/35e25101-0774-40cd-bccd-22e4de1acfe3" />
 <img width="1414" height="723" alt="image" src="https://github.com/user-attachments/assets/20fd116c-b5e4-4da1-a522-b8d036aba8da" />
+
 - **Descripción:**  
   Plataforma que permite hacer preguntas en lenguaje natural sobre propios archivos o bases de datos, con visualización de respuestas y exportación.
 
