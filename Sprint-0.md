@@ -256,7 +256,7 @@ El usuario puede:
 [Github Projects Backlog - DataScope](https://github.com/users/mariafer26/projects/4)
 
 ### 3.3. Sprint 1 Planning
-Revisar la descripción de cada requerimiento funcional para así observar sus ítems necesarios.
+Check each functional requirement description to see its valuable and needed items.
 
 [Github Projects Backlog View List - DataScope](https://github.com/mariafer26/DataScope/issues)
 
@@ -300,7 +300,7 @@ Soporte inicial de escalabilidad | Horizontal con contenedores (Docker)
 
 ### Requisitos no funcionales
 **1. Seguridad**
-* Validación de acceso por roles.
+* Confirmación de acceso por roles.
 * Protección contra inyecciones SQL
 * Autenticación con OAuth2.0 (Google, GitHub, correo institucional)
 
