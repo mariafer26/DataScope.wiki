@@ -158,13 +158,14 @@ El usuario puede:
 
 | Término                  | Definición                                                                 |
 |--------------------------|---------------------------------------------------------------------------|
-| (acá escribes el término)| (acá la def)  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Bases de datos relacionales| Estructuras organizadas de datos donde la información se almacena en tablas relacionadas entre sí mediante claves primarias y foráneas. Utilizan SQL (Structured Query Language) para su gestión. |
+| Excel / Hojas de cálculo | Aplicaciones de software que permiten organizar, analizar y manipular datos en formato tabular, muy usadas por empresas para tareas contables, logísticas o administrativas. |
+| Lenguaje natural | Forma de comunicación que usan los seres humanos, como el español o el inglés. En el contexto del reto, se refiere a permitir que los usuarios formulen preguntas o consultas a los datos en un lenguaje cotidiano. |
+| Consulta a datos | Petición que se realiza a una base de datos o archivo para extraer información específica. Puede hacerse mediante lenguaje estructurado como SQL o a través de lenguaje natural con IA. |
+| Especialistas de datos | Profesionales con conocimientos técnicos en análisis, gestión y visualización de datos. Incluye perfiles como analistas de datos, ingenieros de datos o científicos de datos. |
+| Inteligencia Artificial (IA) | Campo de la informática que busca desarrollar sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como interpretar lenguaje natural o hacer inferencias. |
+| PYMES | Sigla de Pequeñas y Medianas Empresas. Son organizaciones con un número limitado de empleados y facturación, y representan una gran parte del sector productivo. |
+| Fundaciones sin ánimo de lucro | Organizaciones cuyo objetivo principal no es obtener ganancias económicas, sino generar impacto social, ambiental o cultural, y que muchas veces carecen de recursos técnicos. |
 
 ---
 
