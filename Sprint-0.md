@@ -215,3 +215,8 @@ El usuario puede:
 Revisar la descripción de cada requerimiento funcional para así observar sus ítems necesarios.
 
 [Github Projects Backlog View List - DataScope](https://github.com/users/mariafer26/projects/4/views/3)
+
+---
+## 4. Diseño de la arquitectura
+
+### 4.1 Alcance
