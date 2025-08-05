@@ -34,7 +34,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 |------------------------|------------------------------|------------------------|
 | Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project ManagerOwne   |
 | Maria Fernanda Álvarez |                              | Desarrollador         |
-| Alberto                |                              | Arquitecto de Software|
+| Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Arquitecto de Software|
 | Santiago               |                              | Diseñador de Producto |
 | Juan Esteban           |                              | Desarrollador         |
 | Andrés Alarcon         |                              | Tester                |
