@@ -159,7 +159,7 @@ El usuario puede:
 
 ### 1.5 Glossary of Terms
 
-| Término                  | Definición                                                                 |
+|Term             | Definition                                                               |
 |--------------------------|---------------------------------------------------------------------------|
 | Relational databases| Organized data structures where information is stored in tables linked by primary and foreign keys. They use SQL (Structured Query Language) for management. |
 | Excel / Spreadsheets| Software applications that allow you to organize, analyze, and manipulate data in tabular format, widely used by companies for accounting, logistics, and administrative tasks. |
