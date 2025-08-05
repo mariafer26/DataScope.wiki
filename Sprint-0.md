@@ -7,7 +7,7 @@
    1.2 [Personas y Roles](#12-personas-y-roles)  
    1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
    1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
-   1.5 [Glosario de Términos](#2-glosario-de-términos)
+   1.5 [Glosario de Términos](#15-glosario-de-términos)
 2. [Determinación de necesidades](#2-determinación-de-necesidades)  
    2.1 [Requisitos Funcionales](#21-requisitos-funcionales)  
    2.2 [Exploración de antecedentes](#22-exploración-de-antecedentes)
