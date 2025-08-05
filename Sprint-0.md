@@ -174,8 +174,8 @@ El usuario puede:
 ---
 
  
-2. Needs Assessment
-2.1. Functional Requirements
+## 2. Needs Assessment
+### 2.1. Functional Requirements
 - Technique used for prioritizing each requirement → 'MoSCoW'
 - Participants: All team members, through proposal and validation analysis of each requirement (via WhatsApp).
 
