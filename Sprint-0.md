@@ -346,6 +346,8 @@ The diagram illustrates the core components of the DataScope architecture and th
 
 <img width="954" height="294" alt="image" src="https://github.com/user-attachments/assets/f39052c2-fd84-45f6-babd-18b0ef14ad17" />
 
+URL: https://ibb.co/z98FcmD
+
 
 #### **Client Side**
 Users interact through a responsive Single Page Application (SPA) developed with **React** or **Vue**, styled using **Tailwind CSS** or **Bootstrap**.  
@@ -356,7 +358,6 @@ The frontend handles:
 
 It communicates with the backend via **HTTP requests**.
 
----
 
 #### **Backend – Web Application**
 The core logic resides in the **API Backend**, built using **Django REST Framework** or **FastAPI**. Its responsibilities include:
@@ -388,12 +389,10 @@ The core logic resides in the **API Backend**, built using **Django REST Framewo
 - **Activity Logging**  
   Tracks user actions and system events with a logging mechanism for traceability
 
----
 
 #### **External System**
 The **NLP Processor** communicates with the **OpenAI API** (e.g., GPT-4) to translate natural language questions into valid SQL queries.
 
----
 
 #### **Database Layer**
 All application data is stored in a **relational database system** such as **PostgreSQL** or **MySQL**. This includes:
