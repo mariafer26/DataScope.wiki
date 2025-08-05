@@ -22,6 +22,9 @@
    4.3 [Modelado del dominio](#43-modelado-del-dominio)   
    4.4 [Descripción de los componentes](#44-descripción-de-los-componentes)  
    4.5 [Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema) 
+5. [Diseño de Interfaces](#5-diseño-de-interfaces)  
+   5.1 [Prototipo](#51-prototipo)  
+   5.2 [Prueba de prototipo](#52-prueba-de-prototipo)
 ---
 
 ## 1. Generalidades del proyecto
@@ -42,7 +45,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 | Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Arquitecto de Software|
 | Santiago               |                              | Diseñador de Producto |
 | Juan Esteban           |                              | Desarrollador         |
-| Andrés Alarcon         |                              | Tester                |
+| Andrés Alarcon         | afalarconr@eafit.edu.co      | Tester                |
 
 
 ---
@@ -400,3 +403,5 @@ All application data is stored in a **relational database system** such as **Pos
 - Uploaded data sources and metadata  
 - SQL queries and results  
 - Logs, saved queries, and activity history
+
+## 3. Diseño de Interfaces
