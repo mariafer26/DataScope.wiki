@@ -8,8 +8,8 @@
    1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
    1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
    1.5 [Glosario de Términos](#15-glosario-de-términos)
-2. [Determinación de necesidades](#2-determinación-de-necesidades)  
-   2.1 [Requisitos Funcionales](#21-requisitos-funcionales)  
+2. [Needs Assessment](#2-needs-assessment)  
+   2.1 [Functional Requirements](#21-functional-requirements)  
    2.2 [Exploración de antecedentes](#22-exploración-de-antecedentes)
 3. [User Story Mapping y Backlog del Producto](#3-User-Story-Mapping-y-Backlog-del-Producto)  
    3.1 [Story Mapping](#31-story-mapping)  
@@ -174,36 +174,36 @@ El usuario puede:
 ---
 
  
-## 2. Determinación de necesidades
-### 2.1. Requisitos Funcionales
-- Técnica usada para la construcción de la prioridad de cada requisito -> 'MoSCoW'
-- Participa: Todos los integrades mediante proposición y análisis de validéz de cada requisito (Vía WhatsApp).
+2. Needs Assessment
+2.1. Functional Requirements
+- Technique used for prioritizing each requirement → 'MoSCoW'
+- Participants: All team members, through proposal and validation analysis of each requirement (via WhatsApp).
 
-| Código | Requisito Funcional                         | Prioridad (MoSCoW) |
-|--------|---------------------------------------------|---------------------|
-| FR1    | Registro de usuarios                        | Must                |
-| FR2    | Inicio de sesión de usuario                 | Must                |
-| FR3    | Recuperación de contraseña                  | Should              |
-| FR4    | Gestión de roles de usuario                 | Could               |
-| FR5    | Sesión persistente                          | Could               |
-| FR6    | Subida de archivos .csv o .xlsx             | Must                |
-| FR7    | Conexión a base de datos relacional         | Should              |
-| FR8    | Validación de estructura tabular            | Must                |
-| FR9    | Selección de tablas específicas             | Could               |
-| FR10   | Preguntas en lenguaje natural               | Must                |
-| FR11   | Conversión a SQL                            | Must                |
-| FR12   | Mostrar respuesta al usuario                | Must                |
-| FR13   | Manejo de errores NLP                       | Should              |
-| FR14   | Historial de preguntas y respuestas         | Should              |
-| FR15   | Generación automática de gráficos           | Should              |
-| FR16   | Selección del tipo de gráfico               | Should              |
-| FR17   | Métricas básicas automáticas                | Must                |
-| FR18   | Exportación a PDF                           | Could               |
-| FR19   | Guardar análisis favoritos                  | Should              |
-| FR20   | Seguridad de datos de usuario               | Must                |
-| FR21   | Registro de logs de actividad               | Could               |
-| FR22   | Interfaz responsiva                         | Could               |
-| FR23   | Cambiar fuente de datos activa              | Should              |
+| Code  | Functional Requirement                        | Priority (MoSCoW)   |
+|-------|-----------------------------------------------|---------------------|
+| FR1   | User registration                             | Must                |
+| FR2   | User login                                    | Must                |
+| FR3   | Password recovery                             | Should              |
+| FR4   | User role management                          | Could               |
+| FR5   | Persistent session                            | Could               |
+| FR6   | Upload of .csv or .xlsx files                 | Must                |
+| FR7   | Connection to relational database             | Should              |
+| FR8   | Validation of tabular structure               | Must                |
+| FR9   | Selection of specific tables                  | Could               |
+| FR10  | Natural language questions                    | Must                |
+| FR11  | SQL conversion                                | Must                |
+| FR12  | Display response to user                      | Must                |
+| FR13  | NLP error handling                            | Should              |
+| FR14  | Question and answer history                   | Should              |
+| FR15  | Automatic chart generation                    | Should              |
+| FR16  | Chart type selection                          | Should              |
+| FR17  | Automatic basic metrics                       | Must                |
+| FR18  | Export to PDF                                 | Could               |
+| FR19  | Save favorite analyses                        | Should              |
+| FR20  | User data security                            | Must                |
+| FR21  | Activity log recording                        | Could               |
+| FR22  | Responsive interface                          | Could               |
+| FR23  | Switch active data source                     | Should              |
 
 ---
 ### 2.2 Exploración de antecedentes
