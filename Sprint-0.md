@@ -220,3 +220,35 @@ Revisar la descripción de cada requerimiento funcional para así observar sus �
 ## 4. Diseño de la arquitectura
 
 ### 4.1 Alcance
+
+### 4.2 Dimensiones del sistema y requisitos no funcionales
+**Descripción de tiempos esperados en el sistema:**
+* cantidad de usuarios esperados por mes: 50 - 100 usuarios
+* usuarios concurrentes promedio: 2- 4 usuarios simultáneos
+* Crecimiento proyectado: 10–15% mensual durante el primer año
+
+### Cargas y rendimiento esperado
+
+Métrica | Valor estimado
+-- | --
+Consultas por usuario | 5 a 20 por sesión
+Peticiones al backend por segundo | Pico estimado: 10–30 RPS (requests/sec)
+Tamaño promedio de BD cargadas | 2MB – 50MB
+Tiempo de respuesta ideal | ≤ 2 segundos por consulta simple
+Tiempo máximo de respuesta | ≤ 5 segundos para consultas complejas
+Soporte inicial de escalabilidad | Horizontal con contenedores (Docker)
+
+
+### Requisitos no funcionales
+**1. Seguridad**
+* Validación de acceso por roles.
+* Protección contra inyecciones SQL
+* Autenticación con OAuth2.0 (Google, GitHub, correo institucional)
+
+**2. Usabilidad**
+* Visualizaciones claras (gráficas, tablas, alertas)
+* Interfaz minimalista, orientada a usuarios no técnicos.
+
+**3. Mantenibilidad**
+* Código modular y documentado
+---
