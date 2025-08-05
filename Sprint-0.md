@@ -203,6 +203,40 @@ El usuario puede:
 
 ---
 ### 2.2 Exploración de antecedentes
+#### 1. ChatGPT + Code Interpreter (Advanced Data Analysis)
+- **URL:** [https://chat.openai.com/](https://chat.openai.com/)
+- **Pantalla de la aplicación:**
+  ![ChatGPT Code Interpreter](https://github.com/user-attachments/assets/8742af35-1ec6-489e-98be-8ea204583511)
+- **Descripción:**  
+  Esta función de ChatGPT permite a los usuarios cargar archivos .csv o .xlsx y realizar preguntas en lenguaje natural para obtener análisis automáticos, gráficos o cálculos complejos. Utiliza modelos avanzados de lenguaje para interpretar la intención del usuario y generar respuestas útiles basadas en los datos cargados.
+- **Diferencia principal con el proyecto a desarrollar:**  
+  Requiere una cuenta paga (ChatGPT Plus) y no permite la conexión directa a bases de datos relacionales. En contraste, el proyecto propuesto está enfocado en democratizar el acceso gratuito a estas funcionalidades, especialmente para usuarios de pymes y fundaciones, con conexión directa a sus fuentes de datos propias.
+
+#### 2. Wiz.AI – Chat with your data
+- **URL:** [https://www.wiz.ai](https://www.wiz.ai)
+- **Pantallas de la aplicación:**
+  
+<img width="1435" height="698" alt="image" src="https://github.com/user-attachments/assets/e675235e-1a0f-48d3-b206-206b7462760e" />
+<img width="1435" height="588" alt="image" src="https://github.com/user-attachments/assets/422edc60-6489-40d5-9b52-b6ddb1665651" />
+<img width="1427" height="611" alt="image" src="https://github.com/user-attachments/assets/35e25101-0774-40cd-bccd-22e4de1acfe3" />
+<img width="1414" height="723" alt="image" src="https://github.com/user-attachments/assets/20fd116c-b5e4-4da1-a522-b8d036aba8da" />
+- **Descripción:**  
+  Plataforma que permite hacer preguntas en lenguaje natural sobre propios archivos o bases de datos, con visualización de respuestas y exportación.
+- **Diferencia principal con el proyecto a desarrollar:**  
+  Enfocada en clientes corporativos, con precios elevados. Nuestra solución está pensada para fundaciones y pymes con menos recursos.
+
+#### 3. YDataAI (Data Chatbot)
+- **URL:** [https://ydata.ai](https://ydata.ai)
+- **Pantallas de la aplicación:**
+<img width="1529" height="546" alt="image" src="https://github.com/user-attachments/assets/afe834ac-ad01-46bd-bd97-276ab24f0e11" />
+<img width="1220" height="746" alt="image" src="https://github.com/user-attachments/assets/b6dc689a-9c8d-4ba4-a14b-4e6dcf57b20b" />
+<img width="1261" height="754" alt="image" src="https://github.com/user-attachments/assets/e1ebf2de-6113-45c8-a6d4-08108328c69f" />
+<img width="1564" height="561" alt="image" src="https://github.com/user-attachments/assets/82763365-0236-4a8a-8d89-389e0e52a8bc" />
+<img width="1278" height="758" alt="image" src="https://github.com/user-attachments/assets/792eb54b-5435-4d97-9457-c70762c69a55" />
+- **Descripción:**  
+ Plataforma que ofrece asistentes de datos con IA para explorar conjuntos de datos, construir pipelines y realizar análisis exploratorios.
+- **Diferencia principal con el proyecto a desarrollar:**  
+  Más orientada a perfiles técnicos y científicos de datos. La solución planteada es más simple y orientada a usuarios sin conocimientos técnicos.
 
 ---
 
