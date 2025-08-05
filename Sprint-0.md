@@ -342,3 +342,62 @@ DataScope is architected as a modular and scalable platform, where each componen
 
 
 ### 4.5 System Component Diagram
+The diagram illustrates the core components of the DataScope architecture and their interactions across the client, backend, external services, and database layers. The design is modular, layered, and focused on enabling non-technical users to explore structured data using natural language
+
+<img width="954" height="294" alt="image" src="https://github.com/user-attachments/assets/f39052c2-fd84-45f6-babd-18b0ef14ad17" />
+
+
+#### **Client Side**
+Users interact through a responsive Single Page Application (SPA) developed with **React** or **Vue**, styled using **Tailwind CSS** or **Bootstrap**.  
+The frontend handles:
+- User input  
+- File uploads  
+- Displaying results (tables and charts)  
+
+It communicates with the backend via **HTTP requests**.
+
+---
+
+#### **Backend – Web Application**
+The core logic resides in the **API Backend**, built using **Django REST Framework** or **FastAPI**. Its responsibilities include:
+
+- **User Authentication**  
+  Manages login, registration, sessions, and role validation via **Django Auth** and **JWT**
+
+- **File Uploads**  
+  Allows uploading and validating `.csv` or `.xlsx` files through the **File Connector**
+
+- **Database Connections**  
+  Enables connecting to external relational databases (PostgreSQL, MySQL, SQL Server, etc.)
+
+- **Natural Language Processing**  
+  Converts user questions into SQL queries using the **NLP Processor**
+
+- **Query Execution**  
+  Executes SQL instructions using the **SQL Query Engine**
+
+- **Data Visualization**  
+  Generates charts automatically with **Plotly** or **Chart.js**
+
+- **Exporting**  
+  Allows exporting results and visualizations to PDF using **WeasyPrint** or **ReportLab**
+
+- **Query Management**  
+  Saves query history and bookmarks through **Django ORM** models
+
+- **Activity Logging**  
+  Tracks user actions and system events with a logging mechanism for traceability
+
+---
+
+#### **External System**
+The **NLP Processor** communicates with the **OpenAI API** (e.g., GPT-4) to translate natural language questions into valid SQL queries.
+
+---
+
+#### **Database Layer**
+All application data is stored in a **relational database system** such as **PostgreSQL** or **MySQL**. This includes:
+- User accounts and roles  
+- Uploaded data sources and metadata  
+- SQL queries and results  
+- Logs, saved queries, and activity history
