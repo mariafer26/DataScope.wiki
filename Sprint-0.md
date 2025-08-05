@@ -161,14 +161,14 @@ El usuario puede:
 
 | Término                  | Definición                                                                 |
 |--------------------------|---------------------------------------------------------------------------|
-| Bases de datos relacionales| Estructuras organizadas de datos donde la información se almacena en tablas relacionadas entre sí mediante claves primarias y foráneas. Utilizan SQL (Structured Query Language) para su gestión. |
-| Excel / Hojas de cálculo | Aplicaciones de software que permiten organizar, analizar y manipular datos en formato tabular, muy usadas por empresas para tareas contables, logísticas o administrativas. |
-| Lenguaje natural | Forma de comunicación que usan los seres humanos, como el español o el inglés. En el contexto del reto, se refiere a permitir que los usuarios formulen preguntas o consultas a los datos en un lenguaje cotidiano. |
-| Consulta a datos | Petición que se realiza a una base de datos o archivo para extraer información específica. Puede hacerse mediante lenguaje estructurado como SQL o a través de lenguaje natural con IA. |
-| Especialistas de datos | Profesionales con conocimientos técnicos en análisis, gestión y visualización de datos. Incluye perfiles como analistas de datos, ingenieros de datos o científicos de datos. |
-| Inteligencia Artificial (IA) | Campo de la informática que busca desarrollar sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como interpretar lenguaje natural o hacer inferencias. |
-| PYMES | Sigla de Pequeñas y Medianas Empresas. Son organizaciones con un número limitado de empleados y facturación, y representan una gran parte del sector productivo. |
-| Fundaciones sin ánimo de lucro | Organizaciones cuyo objetivo principal no es obtener ganancias económicas, sino generar impacto social, ambiental o cultural, y que muchas veces carecen de recursos técnicos. |
+| Relational databases| Organized data structures where information is stored in tables linked by primary and foreign keys. They use SQL (Structured Query Language) for management. |
+| Excel / Spreadsheets| Software applications that allow you to organize, analyze, and manipulate data in tabular format, widely used by companies for accounting, logistics, and administrative tasks. |
+| Natural language |A form of communication used by humans, such as Spanish or English. In the context of the challenge, it refers to allowing users to ask questions or query data in everyday language.|
+| Query data | A request made to a database or file to extract specific information. It can be done using structured language like SQL or through natural language using AI. |
+| Data specialists | Professionals with technical knowledge in data analysis, management, and visualization. This includes profiles such as data analysts, data engineers, and data scientists.|
+|Artificial Intelligence (AI) |Field of computer science that seeks to develop systems capable of performing tasks that normally require human intelligence, such as interpreting natural language or making inferences. |
+| PYMES |Acronym for Small and Medium-Sized Enterprises. These are organizations with a limited number of employees and revenue, and represent a large portion of the productive sector. |
+| Non-profit foundations | Organizations whose primary objective is not economic profit, but rather social, environmental, or cultural impact, and which often lack technical resources. |
 
 ---
 
