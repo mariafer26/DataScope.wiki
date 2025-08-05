@@ -255,6 +255,20 @@ Revisar la descripción de cada requerimiento funcional para así observar sus �
 ## 4. Diseño de la arquitectura
 
 ### 4.1 Alcance
+El MVP se enfocará en implementar el núcleo funcional de la solución: permitir que los usuarios carguen sus datos (archivos .csv o bases de datos relacionales) y realicen consultas en lenguaje natural para obtener respuestas automáticas en formato tabular o gráfico.
+Dentro del alcance del MVP se incluyen las siguientes funcionalidades:
+- Registro, inicio de sesión y gestión básica de roles.
+- Carga de archivos .csv o .xlsx y conexión a bases de datos externas (PostgreSQL, MySQL, SQLite).
+- Validación de estructuras tabulares para asegurar la legibilidad de los datos.
+- Selección de tablas específicas dentro de bases de datos con múltiples tablas.
+- Procesamiento de preguntas escritas en lenguaje natural.
+- Conversión automática de preguntas en lenguaje natural a consultas SQL.
+- Visualización de resultados en texto, tabla o gráficos básicos (como barras, líneas o pastel).
+- Historial de preguntas realizadas y resultados obtenidos por usuario.
+- Seguridad para garantizar el acceso exclusivo a los datos personales de cada usuario.
+- Interfaz web intuitiva y responsiva, accesible desde dispositivos móviles y de escritorio.
+Este alcance representa la base mínima viable de la solución completa, permitiendo validar su utilidad y funcionamiento antes de incluir funcionalidades adicionales en versiones futuras.
+
 
 ### 4.2 Dimensiones del sistema y requisitos no funcionales
 **Descripción de tiempos esperados en el sistema:**
