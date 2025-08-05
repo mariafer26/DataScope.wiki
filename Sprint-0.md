@@ -11,6 +11,9 @@
 2. [Determinación de necesidades](#2-determinación-de-necesidades)  
    2.1 [Requisitos Funcionales](#21-requisitos-funcionales)  
    2.2 [Exploración de antecedentes](#22-exploración-de-antecedentes)
+3. [User Story Mapping y Backlog del Producto](#3-User-Story-Mapping-y-Backlog-del-Producto)  
+   3.1 [Story Mapping](#31-story-mapping)  
+   3.2 [Backlog](#32-backlog)
 
 ---
 
