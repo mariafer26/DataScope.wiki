@@ -3,7 +3,7 @@
 ##  Table of Contents
 
 1. [Project Overview](#1-project-overview)  
-   1.1 [Descripción del Problema](#11-descripción-del-problema)  
+   1.1 [Problem Description and Solution](#11-problem-description-and-solution)  
    1.2 [Members and Team Roles](#12-members-and-team-roles)  
    1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
    1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
