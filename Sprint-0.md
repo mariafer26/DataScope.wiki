@@ -307,3 +307,13 @@ Soporte inicial de escalabilidad | Horizontal con contenedores (Docker)
 **3. Mantenibilidad**
 * Código modular y documentado
 ---
+
+### 4.3 Domain Model
+The diagram below represents the core entities and relationships within the DataScope system:
+<img width="921" height="719" alt="image" src="https://github.com/user-attachments/assets/18a152b3-16b4-4598-bd1e-3ffe8928bca6" />
+
+* Users can upload structured data through files (CSV, XLSX) or connect to relational databases, which are represented as data sources containing tables and columns
+* They can then submit questions in natural language, which are automatically converted into SQL queries. These queries generate structured results and visual charts to enhance understanding
+* Each query is stored in a user’s history and can be bookmarked as a favorite
+* Users are assigned roles that define their permissions within the platform
+* All key interactions, including logins, data uploads, and queries, are tracked via activity logs to ensure full traceability
