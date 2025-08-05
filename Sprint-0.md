@@ -262,21 +262,21 @@ Check each functional requirement description to see its valuable and needed ite
 ---
 ## 4. Diseño de la arquitectura
 
-### 4.1 Alcance
-El MVP se enfocará en implementar el núcleo funcional de la solución: permitir que los usuarios carguen sus datos (archivos .csv o bases de datos relacionales) y realicen consultas en lenguaje natural para obtener respuestas automáticas en formato tabular o gráfico.
-Dentro del alcance del MVP se incluyen las siguientes funcionalidades:
-- Registro, inicio de sesión y gestión básica de roles.
-- Carga de archivos .csv o .xlsx y conexión a bases de datos externas (PostgreSQL, MySQL, SQLite).
-- Validación de estructuras tabulares para asegurar la legibilidad de los datos.
-- Selección de tablas específicas dentro de bases de datos con múltiples tablas.
-- Procesamiento de preguntas escritas en lenguaje natural.
-- Conversión automática de preguntas en lenguaje natural a consultas SQL.
-- Visualización de resultados en texto, tabla o gráficos básicos (como barras, líneas o pastel).
-- Historial de preguntas realizadas y resultados obtenidos por usuario.
-- Seguridad para garantizar el acceso exclusivo a los datos personales de cada usuario.
-- Interfaz web intuitiva y responsiva, accesible desde dispositivos móviles y de escritorio.
+### 4.1 Scope
+The MVP will focus on implementing the solution's core functionality: allowing users to upload their data (.csv files or relational databases) and run natural language queries to obtain automated responses in tabular or graphical format.
+The scope of the MVP includes the following functionalities:
+- Registration, login, and basic role management.
+- Uploading .csv or .xlsx files and connecting to external databases (PostgreSQL, MySQL, SQLite).
+- Validation of tabular structures to ensure data readability.
+- Selection of specific tables within multi-table databases.
+- Processing of questions written in natural language.
+- Automatic conversion of natural language questions to SQL queries.
+- Display of results in text, tables, or basic graphs (such as bars, lines, or pie charts).
+- History of questions asked and results obtained by user.
+- Security to guarantee exclusive access to each user's personal data.
+- Intuitive and responsive web interface, accessible from mobile and desktop devices.
 
-Este alcance representa la base mínima viable de la solución completa, permitiendo validar su utilidad y funcionamiento antes de incluir funcionalidades adicionales en versiones futuras.
+This scope represents the minimum viable base of the complete solution, allowing us to validate its usefulness and functionality before including additional features in future versions.
 
 
 ### 4.2 Dimensiones del sistema y requisitos no funcionales
