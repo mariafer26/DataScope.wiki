@@ -208,4 +208,5 @@ El usuario puede:
 
 ### 3.3. Sprint 1 Planning
 Revisar la descripción de cada requerimiento funcional para así observar sus ítems necesarios.
+
 [Github Projects Backlog View List - DataScope](https://github.com/users/mariafer26/projects/4/views/3)
