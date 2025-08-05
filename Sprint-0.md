@@ -306,10 +306,11 @@ Soporte inicial de escalabilidad | Horizontal con contenedores (Docker)
 
 **3. Mantenibilidad**
 * Código modular y documentado
----
+
 
 ### 4.3 Domain Model
 The diagram below represents the core entities and relationships within the DataScope system:
+
 <img width="921" height="719" alt="image" src="https://github.com/user-attachments/assets/18a152b3-16b4-4598-bd1e-3ffe8928bca6" />
 
 * Users can upload structured data through files (CSV, XLSX) or connect to relational databases, which are represented as data sources containing tables and columns
@@ -317,3 +318,27 @@ The diagram below represents the core entities and relationships within the Data
 * Each query is stored in a user’s history and can be bookmarked as a favorite
 * Users are assigned roles that define their permissions within the platform
 * All key interactions, including logins, data uploads, and queries, are tracked via activity logs to ensure full traceability
+
+### 4.4 System Components Description
+This section outlines the core components of the DataScope system architecture. Each component fulfills a specific function, is modular, and communicates with others through well-defined interfaces. These components together enable users (especially non-technical profiles) to load, explore, query, and visualize their data with ease
+
+| **Component**                 | **Description**                                                                                          | **Technologies**                                      |
+|------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| Frontend Web Interface       | Responsive interface where users can register, log in, upload data, submit queries in natural language, and view results through tables and charts | React.js or Vue.js, Tailwind CSS or Bootstrap         |
+| Authentication & Role Management | Manages user registration, login, password recovery, persistent sessions, and role-based permissions      | Django Auth, JWT, Firebase Auth                        |
+| API Backend                  | Handles client requests, manages NLP pipeline, executes SQL queries, and returns structured responses     | Django REST Framework, FastAPI                         |
+| NLP Processor                | Translates natural language questions into SQL queries, and provides interpretation error handling and suggestions | OpenAI API (GPT-4), LangChain, spaCy                  |
+| SQL Query Engine             | Executes generated SQL queries over connected data sources and returns raw results                        | SQLAlchemy, psycopg2, pandas                           |
+| File Connector               | Handles .csv and .xlsx uploads, performs structural validation, and parses into tabular data              | pandas, openpyxl, xlrd                                 |
+| Database Connector           | Allows users to connect external relational databases using their credentials                             | SQLAlchemy, psycopg2, MySQLClient                      |
+| Chart Generator              | Automatically generates visualizations (bar, line, pie) based on query outputs                            | Plotly, Chart.js, Matplotlib                           |
+| Export Module                | Allows users to export analysis results and charts as PDF files                                           | WeasyPrint, ReportLab                                  |
+| Query History                | Stores a log of executed queries and their results for later access                                      | PostgreSQL, Django ORM                                 |
+| Saved Analyses               | Enables bookmarking of important or repeated queries for future reuse                                     | Custom Django Model                                    |
+| Activity Logger              | Records key system events and user actions for auditing and traceability                                 | Python logging, custom middleware                      |
+
+Summary
+DataScope is architected as a modular and scalable platform, where each component has a distinct responsibility and can evolve independently. This separation of concerns ensures maintainability, scalability, and long-term adaptability. From natural language processing to SQL execution and data visualization, the entire system is designed to empower users (particularly those without technical expertise) to interact with their data securely, intuitively, and effectively
+
+
+### 4.5 System Component Diagram
