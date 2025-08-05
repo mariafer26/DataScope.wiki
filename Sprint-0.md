@@ -2,9 +2,9 @@
 
 ##  Tabla de Contenidos
 
-1. [Generalidades del proyecto](#1-generalidades-del-proyecto)  
+1. [Project Overview](#1-project-overview)  
    1.1 [Descripción del Problema](#11-descripción-del-problema)  
-   1.2 [Personas y Roles](#12-personas-y-roles)  
+   1.2 [Members and Team Roles](#12-members-and-team-roles)  
    1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
    1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
    1.5 [Glosario de Términos](#15-glosario-de-términos)
@@ -27,17 +27,18 @@
    5.2 [Prueba de prototipo](#52-prueba-de-prototipo)
 ---
 
-## 1. Generalidades del proyecto
+## 1. Project Overview
 
-### 1.1 Descripción del Problema
-Organizaciones como PYMEs, fundaciones e instituciones educativas suelen manejar grandes cantidades de datos estructurados (bases de datos relacionales, hojas de cálculo). Sin embargo, no cuentan con conocimientos técnicos o personal especializado para analizarlos ni tienen herramientas que traduzcan datos complejos en insights claros y útiles. Debido a esto se desaprovecha información valiosa que podría mejorar sus decisiones y operaciones. Inclusive, según 'Datta Ladder' el 45% de los clientes potenciales se filtran como clientes malos ocasionando así, pérdida de oportunidades y reducción de la eficiencia operativa y productiva.
+### 1.1 Problem Description and Solution
+Organizations such as SMEs, foundations, and educational institutions often manage large amounts of structured data (relational databases, spreadsheets). However, they typically lack the technical knowledge or specialized personnel to analyze this data, and they don’t have tools that can translate complex data into clear and actionable insights. As a result, valuable information that could improve their decisions and operations is often wasted. In fact, according to Data Ladder, 45% of potential customers are filtered as bad leads, resulting in lost opportunities and decreased operational and productive efficiency.
 
-Nuestra solución es una aplicación web desarrollada con Django y Bootstrap, que permita conectarse a bases de datos relacionales o cargar hojas de cálculo, en base a esta plantear preguntas en lenguaje natural (ej. “¿Cuál fue el mes con más ventas?”). Luego usar un modelo de lenguaje natural (LLM) que traduzca esas preguntas a SQL, para finalmente ejecutar la consulta y mostrar: Tablas de resultados, estadísticas automáticas y Gráficos visuales e intuitivos.
-Esta solución nos permite “hablar con los datos” y “hacer algo con ellos” sin necesidad de ser experto en consultas SQL, Excel avanzado o contratar un analista.
+Our solution is a web application developed with Django and Bootstrap that allows users to connect to relational databases or upload spreadsheets. Based on this data, users can ask questions in natural language (e.g., “Which month had the highest sales?”). A large language model (LLM) then translates these questions into SQL queries, executes them, and displays: result tables, automatic statistics, and intuitive visual graphs.
+
+This solution enables users to “talk to the data” and “act on it” without needing to be experts in SQL queries, advanced Excel, or hiring a data analyst.
 
 
 
-### 1.2 Personas y Roles
+### 1.2 Members and Team Roles
 | Nombre Completo        | Correo Institucional         | Rol                   |
 |------------------------|------------------------------|------------------------|
 | Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project ManagerOwne   |
