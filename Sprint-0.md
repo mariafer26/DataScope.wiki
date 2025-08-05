@@ -44,7 +44,7 @@ Esta solución nos permite “hablar con los datos” y “hacer algo con ellos�
 | Maria Fernanda Álvarez |                              | Desarrollador         |
 | Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Arquitecto de Software|
 | Santiago               |                              | Diseñador de Producto |
-| Juan Esteban           |                              | Desarrollador         |
+| Juan Esteban           | jebarriost@eafit.edu.co                             | Desarrollador         |
 | Andrés Alarcon         | afalarconr@eafit.edu.co      | Tester                |
 
 
