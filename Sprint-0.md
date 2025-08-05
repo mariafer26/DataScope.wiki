@@ -39,13 +39,13 @@ This solution enables users to “talk to the data” and “act on it” withou
 
 
 ### 1.2 Members and Team Roles
-| Nombre Completo        | Correo Institucional         | Rol                   |
+| Full Name              | Institutional Email          | Role                   |
 |------------------------|------------------------------|------------------------|
-| Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project ManagerOwne   |
-| Maria Fernanda Álvarez | mfalvarezm@eafit.edu.co      | Desarrollador         |
-| Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Arquitecto de Software|
-| Santiago               |                              | Diseñador de Producto |
-| Juan Esteban           | jebarriost@eafit.edu.co                             | Desarrollador         |
+| Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project Manager       |
+| Maria Fernanda Álvarez | mfalvarezm@eafit.edu.co      | Developer             |
+| Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Software Architect |
+| Santiago               |                              | Product Designer      |
+| Juan Esteban           | jebarriost@eafit.edu.co      | Developer             |
 | Andrés Alarcon         | afalarconr@eafit.edu.co      | Tester                |
 
 
