@@ -21,9 +21,9 @@
    4.3 [Modelado del dominio](#43-modelado-del-dominio)   
    4.4 [Descripción de los componentes](#44-descripción-de-los-componentes)  
    4.5 [Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema) 
-5. [Diseño de Interfaces](#5-diseño-de-interfaces)  
-   5.1 [Prototipo](#51-prototipo)  
-   5.2 [Prueba de prototipo](#52-prueba-de-prototipo)
+5. [Interface Design](#5-interface-design)  
+   5.1 [Prototype](#51-prototype)  
+   5.2 [Prototype testing](#52-prototype-testing)
 ---
 
 ## 1. Project Overview
@@ -404,40 +404,36 @@ All application data is stored in a **relational database system** such as **Pos
 - SQL queries and results  
 - Logs, saved queries, and activity history
 
-## 5. Diseño de Interfaces
-### 5.1 Prototipo
+## 5. Interface Design
+### 5.1 Prototype
 
-### 5.2 Prueba de prototipo (casos prueba)
+### 5.2 Prototype Testing (Test Cases)
 
-### Casos de prueba iniciales
+### Initial Test Cases
 
+| Test Case | Objective                                              | Input                                | Expected Result                                     | Actual Result       | Status        |
+|-----------|--------------------------------------------------------|--------------------------------------|-----------------------------------------------------|---------------------|---------------|
+| TC-01     | Register a new user                                    | Valid name, email, and password      | User successfully registered                         | In development       | Success/Fail   |
+| TC-02     | Log in with valid credentials                          | Correct email and password           | Access to the user dashboard                         | In development       | Success/Fail   |
+| TC-03     | Upload a valid .csv file                               | File with columns and rows           | File successfully uploaded and processed             | In development       | Success/Fail   |
+| TC-04     | Ask a question like "What was the month with most sales?" | Natural language question            | Question processed and result displayed              | In development       | Success/Fail   |
+| TC-05     | Generate a bar chart for sales by category             | Properly formatted tabular data      | Chart generated correctly                            | In development       | Success/Fail   |
 
-| Caso de Prueba | Objetivo                                              | Entrada                             | Resultado Esperado                                | Resultado Obtenido | Estado       |
-|----------------|-------------------------------------------------------|-------------------------------------|---------------------------------------------------|---------------------|--------------|
-| CP-01          | Registrar un nuevo usuario                            | Nombre, correo, contraseña válidos  | Usuario registrado exitosamente                   | En desarrollo       | Éxito/Fallo  |
-| CP-02          | Iniciar sesión con credenciales válidas               | Correo y contraseña correctos       | Acceso al panel de usuario                         | En desarrollo       | Éxito/Fallo  |
-| CP-03          | Subir archivo .csv válido                             | Archivo con columnas y filas        | Archivo aceptado y cargado correctamente           | En desarrollo       | Éxito/Fallo  |
-| CP-04          | Escribir una pregunta como “¿Cuál fue el mes con más ventas?” | Pregunta en lenguaje natural        | Consulta procesada y resultado visible             | En desarrollo       | Éxito/Fallo  |
-| CP-05          | Generar gráfico de barras para ventas por categoría   | Datos tabulares adecuados           | Gráfico generado correctamente                     | En desarrollo       | Éxito/Fallo  |
+### User Validation
 
+**User evaluator:** Enrique  
+**Test date:** 08/02/2025  
+**Method:** In-person / remote demonstration
 
-### Validación con el usuario
-Usuario evaluador: Enrique
+#### User Feedback:
+- The design is intuitive and easy to use.
+- The upload button should be more visible.
+- The answers to the questions are easy to understand.
 
-Fecha de prueba: 02/08/2025
+#### Prototype Acceptance:
 
-Método: Demostración presencial / remota 
-
-Comentarios del usuario:
-- El diseño es intuitivo y fácil de usar
-- Sería bueno que el botón de carga esté más visible
-- Los resultados de las preguntas se entienden bien.
-
-Aceptación del prototipo:
-
-Sí – El usuario aprueba el diseño y el desarrollo inicial.
-
-No – El usuario solicitó ajustes.
+✅ **Yes** – The user approves the initial design and development.  
+⬜ **No** – The user requested changes.
 
 
 
