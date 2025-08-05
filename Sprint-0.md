@@ -1,6 +1,6 @@
-#  Wiki del Proyecto
+#  DataScope Project Wiki
 
-##  Tabla de Contenidos
+##  Table of Contents
 
 1. [Project Overview](#1-project-overview)  
    1.1 [Descripción del Problema](#11-descripción-del-problema)  
