@@ -284,7 +284,7 @@ The scope of the MVP includes the following functionalities:
 This scope represents the minimum viable base of the complete solution, allowing us to validate its usefulness and functionality before including additional features in future versions.
 
 
-### <p><strong>4.2 System Dimensions and Non-Functional Requirements</strong></p>
+### 4.2 System Dimensions and Non-Functional Requirements
 <p>Expected System Times:</p>
 <ul>
 <li>Expected users per month: 50 – 100 users</li>
