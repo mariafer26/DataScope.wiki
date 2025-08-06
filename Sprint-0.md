@@ -255,6 +255,8 @@ Platform that offers AI-powered data assistants to explore data sets, build pipe
 
 ## 3. User Story Mapping y Backlog del Producto
 ### 3.1. Story Mapping
+<img width="1605" height="657" alt="image" src="https://github.com/user-attachments/assets/465a71c3-5215-4ebe-bcde-0b76479d4ff7" />
+
 
 ### 3.2. Backlog
 [Github Projects Backlog - DataScope](https://github.com/users/mariafer26/projects/4)
