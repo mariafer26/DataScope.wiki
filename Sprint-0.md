@@ -76,89 +76,89 @@ This solution enables users to “talk to the data” and “act on it” withou
 
 ---
 
-### 1.4 Descripción del Proceso de Interacción
+### 1.4 Description of the Interaction Process
 
-### **Usuario estándar**
-**Objetivo:** Consultar y analizar sus propios datos de manera sencilla.
-
-
-#### **Flujo de interacción:**
-#### 1. Registro o inicio de sesión
-
-* El usuario accede a la pagina principal.
-
-* Se registra con nombre, correo y contraseña.
-
-* Luego inicia sesión con su correo y contraseña.
-
-#### 2. Carga o conexión de datos
-
-El usuario elige entre:
-
-* Subir un archivo .csv o .xlsx.
-
-* Conectar a una base de datos externa (PostgreSQL, MySQL, SQLite).
-
-* El sistema valida el archivo o la base conectada.
-
-* El usuario selecciona una tabla si hay múltiples disponibles.
-
-#### 3. Consulta en lenguaje natural
-
-* El usuario escribe una pregunta como: “¿Cuál fue el mes con más ventas?”.
-
-* El sistema interpreta la pregunta.
-
-* Se genera una consulta SQL automáticamente.
-
-* Se ejecuta la consulta y se muestra el resultado.
-
-#### 4. Visualización y análisis
-
-* El sistema sugiere un gráfico si la consulta lo permite.
-
-* El usuario puede cambiar el tipo de gráfico.
-
-* Se muestran métricas comunes: media, mediana, máximo, mínimo.
-
-#### 5. Acciones adicionales
-
-El usuario puede:
-
-* Exportar el resultado en PDF.
-
-* Guardar la consulta como favorita.
-
-* Consultar el historial de preguntas realizadas.
-
-### **Administrador**
-**Objetivo:** Supervisar y administrar el sistema y a los usuarios.
+### **Standard user**
+**Objective:** To consult and analyze their own data in a simple manner.
 
 
-#### **Flujo de interacción:**
-#### 1. Registro o inicio de sesión
+#### **Interaction flow:**
+#### 1. Registration or login
 
-* El usuario accede a la pagina principal.
+* The user accesses the home page.
 
-* Se registra con nombre, correo y contraseña.
+* They register with their name, email address, and password.
 
-* Luego inicia sesión con su correo y contraseña.
+* They then log in with their email address and password.
 
-#### 2. Gestión de usuarios
+#### 2. Data upload or connection
 
-* Visualiza la lista de usuarios registrados.
+The user chooses between:
 
-* Crea, edita o elimina cuentas.
+* Uploading a .csv or .xlsx file.
 
-* Asigna roles a los nuevos usuarios.
+* Connecting to an external database (PostgreSQL, MySQL, SQLite).
 
-#### 3. Supervisión de datos
+* The system validates the file or the connected database.
 
-* Accede a todas las bases de datos, archivos y consultas del sistema.
+* The user selects a table if there are multiple available.
 
-#### 4. Consultas y análisis
+#### 3. Natural language query
 
-* Puede usar también la funcionalidad de análisis, igual que el usuario estándar.
+* The user types a question such as: “Which month had the highest sales?”
+
+* The system interprets the question.
+
+* An SQL query is generated automatically.
+
+* The query is executed and the result is displayed.
+
+#### 4. Visualization and analysis
+
+* The system suggests a graph if the query allows it.
+
+* The user can change the type of graph.
+
+* Common metrics are displayed: mean, median, maximum, minimum.
+
+#### 5. Additional actions
+
+The user can:
+
+* Export the result to PDF.
+
+* Save the query as a favorite.
+
+* View the history of questions asked.
+
+### **Administrator**
+**Objective:** Supervise and manage the system and users.
+
+
+#### **Interaction flow:**
+#### 1. Registration or login
+
+* The user accesses the home page.
+
+* They register with their name, email address, and password.
+
+* Then logs in with their email address and password.
+
+#### 2. User management
+
+* View the list of registered users.
+
+* Create, edit, or delete accounts.
+
+* Assign roles to new users.
+
+#### 3. Data supervision
+
+* Access all databases, files, and queries in the system.
+
+#### 4. Queries and analysis
+
+* You can also use the analysis functionality, just like a standard user.
 
 ---
 
