@@ -17,7 +17,7 @@
    3.3 [Sprint 1 Planning](#33-Sprint-1-Planning)  
 4. [Diseño de la arquitectura](#4-diseño-de-la-arquitectura)  
    4.1 [Alcance](#41-alcance)  
-   4.2 [Dimensiones del sistema y requisitos no funcionales](#42-Dimensiones-del-sistema-y-requisitos-no-funcionales)  
+   4.2 [System Dimensions and Non-Functional Requirements](#42-System-Dimensions-and-Non-Functional-Requirements)  
    4.3 [Modelado del dominio](#43-modelado-del-dominio)   
    4.4 [Descripción de los componentes](#44-descripción-de-los-componentes)  
    4.5 [Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema) 
