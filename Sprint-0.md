@@ -50,21 +50,26 @@ This solution enables users to “talk to the data” and “act on it” withou
 
 ---
 
-### 1.3 Público Objetivo y Contexto
-1. **Dueños de pymes:** Personas que poseen pequeños negocios y necesitan entender mejor sus datos para tomar decisiones estratégicas, pero sin experiencia técnica en análisis de información ni bases de datos.
-2. **Directores de fundaciones:** Líderes que buscan aprovechar datos no estructurados, como registros o documentos, para mejorar sus programas y gestionar mejor sus recursos, sin conocimientos técnicos en análisis de datos.
-3. **Administradores escolares:** Encargados de gestionar información institucional, que desean extraer insights útiles de datos no estructurados (como correos, informes, registros), sin necesidad de conocimientos especializados en bases de datos.
-4. **Pequeños empresarios:** Emprendedores que quieren sacar valor de sus datos no estructurados para entender mejor a sus clientes o operaciones, pero sin habilidades técnicas en análisis de datos o bases.
-5. **Personas sin conocimientos técnicos en bases de datos ni en analítica de datos:** Usuarios que desean acceder y entender información importante en datos no estructurados mediante herramientas sencillas, sin tener que aprender sobre bases de datos o análisis avanzado.
-6. **Desarrolladores :** estudiantes que pueden colaborar en el backend, pero cuyo objetivo en este proyecto es facilitar a los usuarios finales la extracción de insights, sin que tengan que manejar datos complejos manualmente.
-7. **Administradores del sistema :** Encargados del soporte técnico del sistema, que aseguran que la plataforma funcione correctamente para que los usuarios puedan aprovechar sus datos no estructurados sin complicaciones técnicas
-### **Software que Interactuarán con el Sistema**
-* MySQL, PostgreSQL, SQL Server.
-* Microsoft Excel, Google Sheets.
-* Interfaz Web (Django)
-### **Hardware que Interactuarán con el Sistema**
-* Computadoras portátiles y de escritorio.
-* Servidor Backend
+### 1.3 Target Audience and Context**
+
+1. Small business owners: Individuals who own small businesses and need to better understand their data to make strategic decisions, but lack technical experience in data analysis or databases.
+2. Foundation directors: Leaders who aim to leverage unstructured data, such as records or documents, to improve their programs and manage resources more effectively, without technical knowledge in data analysis.
+3. School administrators: Individuals responsible for managing institutional information who want to extract useful insights from unstructured data (such as emails, reports, records) without needing specialized knowledge in databases.
+4. Small entrepreneurs: Entrepreneurs who want to gain value from their unstructured data to better understand their customers or operations but lack technical skills in data analysis or database management.
+5. People without technical knowledge in databases or data analytics: Users who want to access and understand important information from unstructured data using simple tools, without needing to learn about databases or advanced analytics.
+6. Developers: Students who can collaborate on the backend, but whose goal in this project is to enable end users to extract insights without manually handling complex data.
+7. System administrators: Individuals responsible for the technical support of the system, ensuring the platform operates correctly so users can make use of unstructured data without facing technical difficulties.
+
+**Software Interacting with the System**
+
+- MySQL, PostgreSQL, SQL Server
+- Microsoft Excel, Google Sheets
+- Web Interface (Django)
+
+**Hardware Interacting with the System**
+
+- Laptops and desktop computers
+- Backend server
 ### Diagrama de contexto
 <img width="784" height="536" alt="image" src="https://github.com/user-attachments/assets/e1aa883b-fbbd-4677-bf0c-096d98aa2fcb" />
 
