@@ -24,9 +24,9 @@
 5. [Interface Design](#5-interface-design)  
    5.1 [Prototype](#51-prototype)  
    5.2 [Prototype testing](#52-prototype-testing)
-6. [Client Agreements & Weeklies](#6-client-agreements-&-weeklies)
-   6.1 [Client Agreements](#61-client-agreements)
-   6.2 [Weeklies](#62-weeklies)
+6. [Client Agreements & Weeklies](#6-client-agreements-&-weeklies)  
+   6.1 [Client Agreements](#61-client-agreements)  
+   6.2 [Weeklies](#62-weeklies) 
 ---
 
 ## 1. Project Overview
