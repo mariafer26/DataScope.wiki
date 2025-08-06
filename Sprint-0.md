@@ -454,9 +454,10 @@ All application data is stored in a **relational database system** such as **Pos
 
 ## 6. Client Agreements & Weeklies
 ### 6.1 Client Agreements
-- Weeklies Frequency: Once a week
-- Weeklies Schedule: Tuesday - 3:00PM
-- Meetings and Communication: Teams and Outlook and WhatsApp Group
+- Weeklies Frequency: Once a week.
+- Weeklies Schedule: Tuesday - 3:00PM.
+- Meetings and Communication: Teams, Outlook and WhatsApp Group.
+- Techonolgies: Defined on First and Second Meeting (Previously mentioned).
 
 
 ### 6.2 Weeklies
