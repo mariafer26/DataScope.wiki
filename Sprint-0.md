@@ -6,7 +6,7 @@
    1.1 [Problem Description and Solution](#11-problem-description-and-solution)  
    1.2 [Members and Team Roles](#12-members-and-team-roles)  
    1.3 [Target Audience and Context](#13-Target-Audience-and-Context)  
-   1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
+   1.4 [Description of the Interaction Process](#14-Description-of-the-Interaction-Process)  
    1.5 [Glosario de Términos](#15-glosario-de-términos)
 2. [Needs Assessment](#2-needs-assessment)  
    2.1 [Functional Requirements](#21-functional-requirements)  
