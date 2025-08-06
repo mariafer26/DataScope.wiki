@@ -26,7 +26,8 @@
    5.2 [Prototype testing](#52-prototype-testing)
 6. [Client Agreements & Weeklies](#6-client-agreements-&-weeklies)  
    6.1 [Client Agreements](#61-client-agreements)  
-   6.2 [Weeklies](#62-weeklies) 
+   6.2 [Weeklies](#62-weeklies)  
+7. [Sources and References](#7-Sources-and-References)
 ---
 
 ## 1. Project Overview
@@ -468,3 +469,10 @@ All application data is stored in a **relational database system** such as **Pos
 - Meeting on August 5th (But both parts forgot take evidence)
 - Image Evidence Meeting (5/08/2025):
 <img width="957" height="398" alt="image" src="https://github.com/user-attachments/assets/1bb5e2ad-050e-4c29-b62e-c66533310c3e" />
+
+***
+## 7. Sources and References
+* https://www.gartner.com/en/information-technology/glossary/dark-data
+* https://www.founderjar.com/big-data-statistics/
+* https://dataladder.com/es/el-impacto-de-la-mala-calidad-de-los-datos-riesgos-retos-y-soluciones/
+* https://chat.openai.com/
