@@ -5,7 +5,7 @@
 1. [Project Overview](#1-project-overview)  
    1.1 [Problem Description and Solution](#11-problem-description-and-solution)  
    1.2 [Members and Team Roles](#12-members-and-team-roles)  
-   1.3 [Público Objetivo y Contexto](#13-público-objetivo-y-contexto)  
+   1.3 [Target Audience and Context](#13-Target-Audience-and-Context)  
    1.4 [Descripción del Proceso de Interacción](#14-descripción-del-proceso-de-interacción)  
    1.5 [Glosario de Términos](#15-glosario-de-términos)
 2. [Needs Assessment](#2-needs-assessment)  
@@ -50,7 +50,7 @@ This solution enables users to “talk to the data” and “act on it” withou
 
 ---
 
-### 1.3 Target Audience and Context**
+### 1.3 Target Audience and Context
 
 1. Small business owners: Individuals who own small businesses and need to better understand their data to make strategic decisions, but lack technical experience in data analysis or databases.
 2. Foundation directors: Leaders who aim to leverage unstructured data, such as records or documents, to improve their programs and manage resources more effectively, without technical knowledge in data analysis.
