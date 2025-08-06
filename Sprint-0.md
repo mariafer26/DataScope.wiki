@@ -16,7 +16,7 @@
    3.2 [Backlog](#32-backlog)   
    3.3 [Sprint 1 Planning](#33-Sprint-1-Planning)  
 4. [Diseño de la arquitectura](#4-diseño-de-la-arquitectura)  
-   4.1 [Alcance](#41-alcance)  
+   4.1 [Scope](#41-scope)  
    4.2 [System Dimensions and Non-Functional Requirements](#42-System-Dimensions-and-Non-Functional-Requirements)  
    4.3 [Domain Model](#43-Domain-Model)   
    4.4 [System Components Description](#44-System-Components-Description)  
