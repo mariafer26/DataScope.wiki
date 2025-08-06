@@ -259,7 +259,7 @@ Platform that offers AI-powered data assistants to explore data sets, build pipe
 
 
 ### 3.2. Backlog
-<img width="1718" height="700" alt="image" src="https://github.com/user-attachments/assets/fb5a94be-cd48-4bb8-8e3f-62432575e6ea" />
+[Github Projects Backlog - DataScope](https://github.com/users/mariafer26/projects/4)
 
 ### 3.3. Sprint 1 Planning
 Check each functional requirement description to see its valuable and needed items.
