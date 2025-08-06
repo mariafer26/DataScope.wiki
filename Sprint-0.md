@@ -284,36 +284,42 @@ The scope of the MVP includes the following functionalities:
 This scope represents the minimum viable base of the complete solution, allowing us to validate its usefulness and functionality before including additional features in future versions.
 
 
-### 4.2 Dimensiones del sistema y requisitos no funcionales
-**Descripción de tiempos esperados en el sistema:**
-* cantidad de usuarios esperados por mes: 50 - 100 usuarios
-* usuarios concurrentes promedio: 2- 4 usuarios simultáneos
-* Crecimiento proyectado: 10–15% mensual durante el primer año
+### <p><strong>4.2 System Dimensions and Non-Functional Requirements</strong></p>
+<p>Expected System Times:</p>
+<ul>
+<li>Expected users per month: 50 – 100 users</li>
+<li>Average concurrent users: 2 – 4 simultaneous users</li>
+<li>Projected growth: 10–15% monthly during the first year</li>
+</ul>
+<p><strong>Load and Expected Performance</strong></p>
 
-### Cargas y rendimiento esperado
-
-Métrica | Valor estimado
+Metric | Estimated Value
 -- | --
-Consultas por usuario | 5 a 20 por sesión
-Peticiones al backend por segundo | Pico estimado: 10–30 RPS (requests/sec)
-Tamaño promedio de BD cargadas | 2MB – 50MB
-Tiempo de respuesta ideal | ≤ 2 segundos por consulta simple
-Tiempo máximo de respuesta | ≤ 5 segundos para consultas complejas
-Soporte inicial de escalabilidad | Horizontal con contenedores (Docker)
+Queries per user | 5 to 20 per session
+Backend requests per second | Estimated peak: 10–30 RPS (requests/sec)
+Average size of uploaded databases | 2MB – 50MB
+Ideal response time | ≤ 2 seconds for simple queries
+Maximum response time | ≤ 5 seconds for complex queriess
+Initial scalability support | Horizontal with containers (Docker)
 
 
-### Requisitos no funcionales
-**1. Seguridad**
-* Confirmación de acceso por roles.
-* Protección contra inyecciones SQL
-* Autenticación con OAuth2.0 (Google, GitHub, correo institucional)
-
-**2. Usabilidad**
-* Visualizaciones claras (gráficas, tablas, alertas)
-* Interfaz minimalista, orientada a usuarios no técnicos.
-
-**3. Mantenibilidad**
-* Código modular y documentado
+<p><strong>Non-Functional Requirements</strong></p>
+<p><strong>1. Security</strong></p>
+<ul>
+<li>Role-based access confirmation</li>
+<li>Protection against SQL injections</li>
+<li>Authentication via OAuth 2.0 (Google, GitHub, institutional email)</li>
+</ul>
+<p><strong>2. Usability</strong></p>
+<ul>
+<li>Clear visualizations (charts, tables, alerts)</li>
+<li>Minimalist interface, aimed at non-technical users</li>
+</ul>
+<p><strong>3. Maintainability</strong></p>
+<ul>
+<li>Modular and well-documented code</li>
+</ul>
+<!-- notionvc: 65bf63f6-c27a-4c96-acab-7d261b0c9b4c -->
 
 
 ### 4.3 Domain Model
