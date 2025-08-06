@@ -43,7 +43,7 @@ This solution enables users to “talk to the data” and “act on it” withou
 | Felipe Castro Jaimes   | fcastroj@eafit.edu.co        | Project Manager       |
 | Maria Fernanda Álvarez | mfalvarezm@eafit.edu.co      | Developer             |
 | Alberto Daniel Cervantes Forero| adcervantf@eafit.edu.co | Software Architect |
-| Santiago               |                              | Product Designer      |
+| Santiago Vélez         | svelezb6@eafit.edu.co        | Product Designer      |
 | Juan Esteban           | jebarriost@eafit.edu.co      | Developer             |
 | Andrés Alarcon         | afalarconr@eafit.edu.co      | Tester                |
 
