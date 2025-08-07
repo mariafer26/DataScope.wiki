@@ -7,15 +7,15 @@
    1.2 [Members and Team Roles](#12-members-and-team-roles)  
    1.3 [Target Audience and Context](#13-Target-Audience-and-Context)  
    1.4 [Description of the Interaction Process](#14-Description-of-the-Interaction-Process)  
-   1.5 [Glosario de Términos](#15-glosario-de-términos)
+   1.5 [Glossary of Terms](#15-glossary-of-terms)
 2. [Needs Assessment](#2-needs-assessment)  
    2.1 [Functional Requirements](#21-functional-requirements)  
-   2.2 [Exploración de antecedentes](#22-exploración-de-antecedentes)
+   2.2 [Background Exploration](#22-background-exploration)
 3. [User Story Mapping y Backlog del Producto](#3-User-Story-Mapping-y-Backlog-del-Producto)  
    3.1 [Story Mapping](#31-story-mapping)  
    3.2 [Backlog](#32-backlog)   
    3.3 [Sprint 1 Planning](#33-Sprint-1-Planning)  
-4. [Diseño de la arquitectura](#4-diseño-de-la-arquitectura)  
+4. [Architecture Desing](#4-architecture-design)  
    4.1 [Scope](#41-scope)  
    4.2 [System Dimensions and Non-Functional Requirements](#42-System-Dimensions-and-Non-Functional-Requirements)  
    4.3 [Domain Model](#43-Domain-Model)   
@@ -24,7 +24,7 @@
 5. [Interface Design](#5-interface-design)  
    5.1 [Prototype](#51-prototype)  
    5.2 [Prototype testing](#52-prototype-testing)
-6. [Client Agreements & Weeklies](#6-client-agreements-&-weeklies)  
+6. [Client Agreements and Weeklies](#6-client-agreements-and-weeklies)  
    6.1 [Client Agreements](#61-client-agreements)  
    6.2 [Weeklies](#62-weeklies)  
 7. [Sources and References](#7-Sources-and-References)
@@ -271,7 +271,7 @@ Check each functional requirement description to see its valuable and needed ite
 [Github Projects Backlog View List - DataScope](https://github.com/mariafer26/DataScope/issues)
 
 ---
-## 4. Diseño de la arquitectura
+## 4. Architecture Design
 
 ### 4.1 Scope
 The MVP will focus on implementing the solution's core functionality: allowing users to upload their data (.csv files or relational databases) and run natural language queries to obtain automated responses in tabular or graphical format.
@@ -453,7 +453,7 @@ All application data is stored in a **relational database system** such as **Pos
 ✅ **Yes** – The user approves the initial design and development.  
 ⬜ **No** – The user requested changes.
 
-## 6. Client Agreements & Weeklies
+## 6. Client Agreements and Weeklies
 ### 6.1 Client Agreements
 - Weeklies Frequency: Once a week.
 - Weeklies Schedule: Tuesday - 3:00PM.
