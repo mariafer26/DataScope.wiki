@@ -112,6 +112,37 @@ DataScope’s target market is primarily comprised of:
 
 ### Competitor Analysis
 
+The data analysis tools market includes several established and emerging players. DataScope competes primarily with **Business Intelligence (BI) platforms** and **AI-based solutions**.
+
+#### Main Competitors
+
+1. **Power BI (Microsoft)**  
+   - **Strengths**: Deep integration with Microsoft products, large user community, advanced visualizations, enterprise-level support.  
+   - **Weaknesses**: Steep learning curve, requires technical knowledge for complex setups, increasing scalability costs.  
+
+2. **Tableau (Salesforce)**  
+   - **Strengths**: High-quality visualizations, advanced analytics, strong positioning among large enterprises.  
+   - **Weaknesses**: High licensing costs, technical learning curve, more suitable for professional analysts.  
+
+3. **Google Data Studio (Looker Studio)**  
+   - **Strengths**: Native integration with Google Workspace, free basic version, easy report sharing.  
+   - **Weaknesses**: Limited advanced features, dependent on stable internet, less customization compared to Tableau.  
+
+4. **LLM-based solutions** (e.g., ChatGPT with Excel or SQL plugins)  
+   - **Strengths**: Natural language queries, fast response generation, immediate cloud access.  
+   - **Weaknesses**: Limited adaptation to local business contexts, security and privacy risks, reliance on external services.  
+
+#### DataScope’s Advantages
+- **Ease of use**: conversational interface with no learning curve.  
+- **Local focus**: designed for Latin American companies with limited technological resources.  
+- **Competitive cost**: affordable for SMEs and NGOs.  
+- **Security and control**: user and role management tailored to small and medium-sized organizations.  
+
+#### Competitive Challenges
+- Competing with the global strength and recognition of brands like Microsoft, Salesforce, and Google.  
+- Building trust in stability, reliability, and scalability as an emerging product.  
+
+
 
 ***
 
