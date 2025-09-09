@@ -67,6 +67,23 @@ This product aligns with the needs of the target market (SMEs, non-profit founda
 
 ### Target Market
 
+DataScope’s target market is primarily comprised of:
+
+- **Small and medium-sized enterprises (SMEs)** in Colombia and Latin America that rely on Excel or databases to manage information but lack specialized data analysis teams.  
+- **Foundations and non-profit organizations** that need to leverage their data for reporting but lack the resources to hire technical staff.  
+- **Large companies** with complex internal processes seeking fast, accessible solutions to democratize access to information across their employees.  
+
+#### Comparative Strengths
+- **Accessibility and simplicity**: requires no technical knowledge, making adoption easier.  
+- **Local focus**: specifically designed for the Latin American market, considering regional needs and constraints.  
+- **Competitive cost**: reduces the need for hiring data analysts, providing a key advantage for SMEs and non-profits with limited budgets.  
+
+#### Comparative Weaknesses
+- **Competition with established tools**: strong market players such as Power BI, Tableau, or Google Data Studio.  
+- **Dependence on digital infrastructure**: adoption may be slower in organizations with low levels of digitalization.  
+- **Initial scalability challenges**: as an emerging product, DataScope must prove its stability and reliability against established solutions.  
+
+
 ### Competition
 
 ### Short- and Long-Term Objectives
