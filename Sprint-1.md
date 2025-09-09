@@ -46,27 +46,24 @@ DataScope's value proposition lies in democratizing access to data, eliminating 
 ### Founders / Management Team
 
 ### Products / Services
-DataScope offers an artificial intelligence-based web platform that allows any user to query data in natural language, without the need for technical knowledge of SQL or programming.
 
-Our main products and services are:
+**DataScope** is an artificial intelligence–based web platform that allows any user to query data in natural language, without requiring technical knowledge of SQL or programming.
 
-*Data loading and management: integration with Excel files and relational databases.
+Our main products and services include:
 
-*Natural language queries: the user asks simple questions and receives precise answers.
+- **Data loading and management**: seamless integration with Excel files and relational databases.  
+- **Natural language queries**: users ask simple questions and receive precise, context-aware answers.  
+- **Automatic results visualization**: generation of tables, statistics, and graphs for quick interpretation.  
+- **Access control and security**: user and role management to ensure privacy and reliability.  
 
-*Automatic results visualization: generation of tables, statistics, and graphs for quick interpretation.
+DataScope’s innovation lies in its focus on simplicity. Unlike traditional Business Intelligence tools (such as Power BI or Tableau), which require technical skills or prior training, DataScope provides an **intuitive conversational interface** that reduces the learning curve to zero.
 
-*Access control and security: management of users and roles to ensure privacy and reliability.
+This product aligns with the needs of the target market (SMEs, non-profit foundations, and Latin American organizations) because it:
 
-DataScope's innovation lies in its approach to simplicity: while other Business Intelligence tools (such as Power BI or Tableau) require technical knowledge or training, DataScope offers an intuitive conversational interface that reduces the learning curve to zero.
+- **Reduces costs** by lowering dependence on specialized personnel.  
+- **Accelerates decision-making** through faster and more accessible insights.  
+- **Democratizes access to information**, enabling any employee to analyze data effectively.  
 
-This product is aligned with the needs of the target market (SMEs, foundations, and Latin American organizations) because it:
-
-*Reduces specialized personnel costs.
-
-*Accelerates strategic decision-making.
-
-*Democratizes access to information, making it easier for any employee to analyze data.
 
 ### Target Market
 
