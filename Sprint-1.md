@@ -87,6 +87,21 @@ DataScope’s target market is primarily comprised of:
 ### Competition
 
 ### Short- and Long-Term Objectives
+### Short-Term Goals
+* Finalize integration with external databases: Complete the connection to external databases and table selection, allowing the user to connect to at least one type of external database and select the desired table. This will increase flexibility. (3 weeks)
+
+* Strengthen security and user management: Implement role management and password recovery. The system will distinguish between admin and user roles and support email-based recovery. (5 weeks)
+
+* Improve data export and reporting: Finish the function to export results to PDF, including charts and tables. The system will generate a valid PDF with at least one query exported with a table and a chart, enabling users to share and document their results. (3 weeks)
+
+### Long-Term Goals
+* Scalability and robustness in data integration: Expand support to multiple data sources (PostgreSQL, MySQL, SQL Server, Google Sheets) and allow for seamless switching between them.
+
+* Optimization of user experience and advanced visualization: Implement interactive and advanced visualizations (dashboards, dynamic filters) and allow users to save queries/analyses as favorites, using libraries like Plotly/Dash.
+
+* Optimization of the natural language query engine: Improve the accuracy and robustness of the NL→SQL model with error handling, intelligent suggestions, and the option to select between different LLMs.
+
+* Production deployment with a focus on usability and compatibility: Ensure a fully responsive web interface with support for various devices, performance optimization, and real-world user testing
 
 
 ***
