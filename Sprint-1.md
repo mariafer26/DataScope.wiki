@@ -150,6 +150,22 @@ The data analysis tools market includes several established and emerging players
 
 ### Product / Service Description
 
+**DataScope** is a web-based data analysis platform that enables natural language queries on Excel files and relational databases, delivering immediate results in the form of tables, statistics, and visualizations.
+
+#### Key Features
+- **Easy data loading**: seamless integration with Excel files and connection to relational databases.  
+- **Natural language queries**: users can ask written questions conversationally and receive accurate answers.  
+- **Automatic visualizations**: generation of tables, graphs, and statistics to facilitate information interpretation.  
+- **User and role management**: access control and security to protect organizational data.  
+- **Intuitive chat-like interface**: simple and user-friendly design that eliminates the learning curve.  
+
+#### Key Customer Benefits
+- **Time savings**: immediate responses without relying on technical staff.  
+- **Cost reduction**: minimizes the need to hire specialized data analysts.  
+- **Democratized access**: empowers any employee, regardless of technical background, to access valuable information.  
+- **Improved decision-making**: agile and reliable data access to respond quickly to business needs.  
+- **Local adaptation**: designed with the Latin American market in mind, prioritizing accessibility and simplicity.  
+
 ### Value Proposition
 
 ### Product Life Cycle
