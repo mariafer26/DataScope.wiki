@@ -37,6 +37,11 @@
 ## 1. Executive Summary
 
 ### Business description
+DataScope is a web platform that transforms the way organizations access the information contained in their files and databases. Our product allows users to perform natural language queries on spreadsheets (Excel) or relational databases, obtaining immediate answers in the form of tables, statistics, and visualizations.
+
+The problem we solve is the technical barrier that small and medium-sized businesses, foundations, and large organizations face when working with data: they currently rely on specialized SQL or analytics personnel to extract useful information, which generates high costs, long times, and delayed decisions.
+
+DataScope's value proposition lies in democratizing access to data, eliminating the need for technical knowledge and giving any user the ability to quickly obtain clear and reliable information. This makes DataScope an innovative solution that combines artificial intelligence and ease of use, specifically designed for the Colombian and Latin American business context.
 
 ### Founders / Management Team
 
