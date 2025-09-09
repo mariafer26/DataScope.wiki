@@ -168,6 +168,24 @@ The data analysis tools market includes several established and emerging players
 
 ### Value Proposition
 
+**DataScope** provides organizations with a fast, simple, and accessible way to extract insights from their data—without requiring SQL knowledge or complex analysis tools.  
+
+#### Client Problem
+SMEs, foundations, and companies in Latin America often store their data in Excel or relational databases, but face three main barriers:  
+
+- **High costs** due to reliance on specialized personnel.  
+- **Delays** in obtaining reports and actionable insights.  
+- **Adoption challenges** with traditional BI tools (e.g., Power BI, Tableau) that demand technical training.  
+
+#### Our Solution
+DataScope overcomes these barriers with a **conversational platform** that enables natural language queries and delivers immediate answers in the form of tables, statistics, and visualizations.  
+
+#### Unique Value Proposition
+- **Democratized access to data**: any user can ask questions and obtain clear, reliable information.  
+- **Reduced costs and time**: faster decision-making without depending on specialized analysts.  
+- **Local focus**: designed with the specific needs and limitations of Latin American organizations in mind.  
+- **Innovation**: combines simplicity and precision through the use of an LLM tailored for business data.  
+
 ### Product Life Cycle
 
 
