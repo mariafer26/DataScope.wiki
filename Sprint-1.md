@@ -37,6 +37,9 @@
 
 
 ## 7. [Functional Test Case Design](#7-functional-test-case-design)
+- [Test cases](#1-test-cases)
+- [Testing and error execution](#2-testing-and-error-execution)
+- [Connection HU-CPErrors](#3-Connection-HU-CPErros)
 
 ## 8. [Software Quality and Extras](#8-software-quality-and-extras)
 - [Naming Standards](#1-naming-standards)
