@@ -728,3 +728,25 @@ jobs:
         run: pytest
 
 ```
+
+### Enforcement  
+
+- All push and pull Requests must pass **flake8**, **black**, and **bandit** checks.  
+- A **branch protection rule** on `main` blocks merging unless:  
+  - ✅ The pipeline is green.  
+  - ✅ At least one peer review approves the PR.  
+
+### 4. Security Analysis  
+
+The project integrates **bandit** into the CI workflow. This ensures that every PR is scanned for vulnerabilities automatically.  
+
+### Example of Security Issues Bandit Detects  
+
+- Use of unsafe functions (`eval`, `exec`).  
+- Insecure use of temporary files.  
+- Hardcoded passwords or secrets.  
+- Weak cryptographic functions.  
+
+By embedding **bandit** directly into the pipeline, the project ensures that code with potential vulnerabilities is detected **before merging to main**.  
+ 
+
