@@ -522,6 +522,78 @@ All User Stories (US) from Sprint 1 include acceptance criteria and functional t
 
 
 ## 2. Testing and error execution
+Several test cases were executed using CSV/XLSX files, which can be found in the “media” section of the code repository on GitHub. Additionally, login and user registration functionalities were tested. These files were processed and delivered according to the previously defined requirements (Upload CSV/XLSX Files, Tabular Structure Validation, Natural Language Questions, Display Response to User, Automatic Basic Metrics).
+
+### Test Evidence  
+<img width="921" height="515" alt="image" src="https://github.com/user-attachments/assets/ce94bcd9-56bc-4765-866d-261d9f0ff93e" />
+<img width="921" height="419" alt="image" src="https://github.com/user-attachments/assets/605b2fdf-dc0f-444f-bf58-c628595fed82" />
+<img width="576" height="380" alt="image" src="https://github.com/user-attachments/assets/e3f1dc2f-942d-45d3-8089-7aaed4fed2c6" />
+<img width="921" height="501" alt="image" src="https://github.com/user-attachments/assets/1f1511b3-52a4-4878-839c-5f70be58c973" />
+
+## Bug Reports
+<img width="921" height="492" alt="image" src="https://github.com/user-attachments/assets/b063b1da-3ffd-444e-b961-fe4e3e5bfad6" />
+
+### BUG-001 — 403 “CSRF verification failed” on `/login/`
+
+- **Area:** Authentication  
+- **Environment:** Dev — Django 5.2.5, Python 3.13, SQLite, DEBUG=True  
+- **Evidence:** 403 screen with message “CSRF token from POST incorrect.”
+
+**Steps to Reproduce:**
+1. Open `/login/`.
+2. Enter username and password.
+3. Submit the form.
+
+**Expected Result:**
+- If credentials are valid, log in and redirect to Home/Dashboard.
+- If invalid, show error on the form and remain on the page.
+
+**Actual Result:**
+- 403 Response: “CSRF verification failed. CSRF token from POST incorrect.”
+
+**Probable Causes:**
+- Missing `{% csrf_token %}` inside `<form>` in `templates/login.html`.
+- Submission via fetch/JS without sending CSRF token in `X-CSRFToken` header.
+- Outdated token (e.g., navigating back after login).
+- Incomplete CSRF configuration: domain/host not included in `CSRF_TRUSTED_ORIGINS`.
+
+**Severity / Priority / Status:**
+- Severity: High (blocks login)
+- Priority: High
+- Status: Fixed
+
+<img width="979" height="508" alt="image" src="https://github.com/user-attachments/assets/8cc79609-b5f8-41c1-9ed3-c39c4044782f" />
+
+### BUG-002 — OperationalError: no such table … on `/upload/`
+
+- **Area:** File Upload / Data Preview (FR6/FR8)  
+- **Environment:** Dev — Django 5.2.5, Python 3.13, SQLite, DEBUG=True  
+- **Evidence:** trace showing `OperationalError: no such table: <app>_<model>`
+
+**Steps to Reproduce:**
+1. Open `/upload/`.
+2. Select a `.csv` or `.xlsx` file.
+3. Submit the form.
+
+**Expected Result:**
+- The file is processed and a data preview (first rows) and basic metrics are displayed.
+
+**Actual Result:**
+- 500 Error with `OperationalError: no such table: <app>_<model>`.
+
+**Probable Causes:**
+- A model was added/used (e.g., in a `ModelForm`, signal, or view) but migrations were not applied.
+- The app was not listed in `INSTALLED_APPS` during migration.
+- The `db.sqlite3` database was regenerated/cleaned and lacks required tables.
+
+**Severity / Priority / Status:**
+- Severity: High (blocks upload flow)
+- Priority: High
+- Status: Fixed
+
+**Closure Criteria (Re-test):**
+- Upload valid `.csv`/`.xlsx` files and confirm data preview is shown without 500 errors; flow should continue to basic metrics.
+
 
 ## 3. Connection HU-CPErrors
 
