@@ -639,10 +639,33 @@ Examples of naming conventions observed in the codebase:
 These alignments demonstrate **clear adherence not only to Python PEP 8 but also to Django’s official guidelines**, which build upon PEP 8 to encourage predictable naming for models, apps, and views. This is critical when scaling the project or integrating with third-party Django apps, since the patterns will already match community expectations.
 
 
-### 2. Static Code Analysis
+### 2. Static Code Analysis  
 
+To ensure consistency, readability, and security across the codebase, we implemented **three static analysis tools** that follow Python and Django community standards:  
 
+- **flake8** → validates PEP8 compliance, code quality, and naming conventions.  
+- **black** → automatic code formatter that enforces style consistency.  
+- **bandit** → static analyzer for security vulnerabilities in Python code.  
 
-## 3. Branching stategy
+### Justification  
 
-## 4. Pipeline
+- **flake8** this allows the team to identify style issues and enforce naming conventions recommended by the Python community, also allows the team to automatically fix the conventions and improve them.  
+- **black** removes subjectivity from code formatting, ensuring all developers produce code that looks the same. This saves time in code reviews by eliminating formatting discussions.  
+- **bandit** allows to ensure that security checks are part of the development workflow, preventing common Python vulnerabilities (e.g., unsafe use of `eval`, insecure hash functions, hardcoded secrets).  
+
+### Configuration  
+
+We defined the following project-wide rules:  
+
+- **flake8** (`.flake8` file):  
+  ```ini
+  [flake8]
+  max-line-length = 120
+  extend-ignore = E203, W503, E266, W501,
+  exclude = 
+      .git,
+      __pycache__,
+      venv,
+      migrations,
+     .venv,
+     env,      
