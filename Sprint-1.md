@@ -764,7 +764,29 @@ By embedding **bandit** directly into the pipeline, the project ensures that cod
  
 
 ## 9. Meetings Evidence
-Weeklie: 9/9/2025
-<img width="921" height="501" alt="image" src="https://github.com/user-attachments/assets/dc165d15-8a4d-4ce0-b533-62004b014ed7" />
+
+### Weeklie: 12/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/6eeefbde-bbb8-4aae-86b0-ac727a3fe2b4" />
+---
+
+### Weeklie: 19/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/dfc3091c-b599-4e56-985b-6e9ae40f2c52" />
+---
+
+### Weeklie: 26/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/cad58547-f382-4bd7-89e1-06c9e67b705b" />
+---
+
+### Weeklie: 2/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/a5b92cea-2cbc-4801-b6ba-bc755652afdc" />
+---
+
+### Weeklie: 9/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/7833ad97-53ef-4076-bbeb-80fc202a3b15" />
 
 
+### Agreements Update:
+- Weeklies Frequency: Once a week.
+- Weeklies Schedule: Tuesday - 5:00PM.
+- Meetings and Communication: Teams, Outlook and WhatsApp Group.
+- Techonolgies: Defined on First and Second Meeting (Previously mentioned).
