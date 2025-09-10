@@ -111,6 +111,17 @@ DataScope’s target market is primarily comprised of:
 ## 2. Business Description
 
 ### History and Background
+The DataScope project arises from the need to make data analysis more accessible for organizations that lack specialized technical staff. In many cases, small businesses, foundations, and school administrators have relevant data (sales, students, donations, inventories) but lack the tools and technical knowledge to transform it into useful information for decision-making.
+The project’s development has been marked by several key milestones:
+
+The beginning with Sprint 0, where it was defined that the main obstacle for many organizations was the lack of technical skills to manipulate and analyze data. The proposed solution was a platform capable of translating natural language questions into SQL queries, generating clear and visual results.
+
+The construction of the Minimum Viable Product (MVP), which included the first functionalities: user registration and login, CSV/XLSX file upload, natural language query input, and results visualization in tables.
+
+First completed functionalities, which achieved user registration and login, data upload from files, natural language questions, translation to SQL, and results visualization in tables. Basic statistics (maximum, minimum, average, median) were also automated.
+
+The current stage, where the focus is on expanding the platform’s flexibility with external database connections, results export to PDF, and specific table selection.
+
 
 ### Mission and Vision
 
