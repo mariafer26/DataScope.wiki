@@ -597,6 +597,23 @@ Several test cases were executed using CSV/XLSX files, which can be found in the
 
 ## 3. Connection HU-CPErrors
 
+There is a logical and documented connection between requirements, tests, and errors. This guarantees end-to-end traceability and prevents the execution of out-of-scope tests. We maintain full traceability from User Story/Feature Request (US/FR) → Acceptance Criteria (AC) → Test Case (TC) → Evidence → Error (Issue/BUG).
+
+###  Traceability
+
+- Each TC explicitly references its corresponding US/FR and the AC it validates (using the Given/When/Then format).
+- If a TC fails, it is reported in the bug section.
+- Each Issue references the affected TC and US/FR, and includes supporting evidence.
+- Cycle closure follows this flow:  
+  `US → AC → TC → Evidence → Bug (optional) → Fix → Re-test → Closure`
+
+### Control
+
+Test cases are derived directly from the acceptance criteria of each US/FR and only cover the defined scope. No tests are executed unless they are mapped to a requirement. To ensure this:
+
+- Each AC has at least one associated TC.
+- Issues include the affected US/FR and TC in their title or tags (e.g., `area:auth`, `area:upload`, etc.).
+
 
 
 # **Software Quality**
