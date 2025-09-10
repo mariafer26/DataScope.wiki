@@ -667,5 +667,5 @@ We defined the following project-wide rules:
       __pycache__,
       venv,
       migrations,
-     .venv,
-     env,      
+      .venv,
+      env,      
