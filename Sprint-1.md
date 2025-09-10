@@ -147,7 +147,6 @@ In the long term, we aim to establish ourselves as a solution that combines cutt
 
 ### Target Customers
 
-### Target customers: 
 * Small business owners: Individuals who need to understand their data to make strategic decisions but lack technical expertise in data analysis or database management.
 * Non-technical users: Individuals who want to access and understand important information from unstructured data using simple tools.
 * Foundation directors: Leaders interested in leveraging unstructured data (such as records or documents) to improve programs and manage resources without technical knowledge in analysis.
