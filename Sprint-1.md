@@ -31,6 +31,12 @@
 - [Key Milestones](#key-milestones)  
 - [Required Resources](#required-resources)  
 
+## 6. [Code Development](#6-code-development)
+
+## 7. [Functional Test Case Design] (#7-functional-test-case-design)
+
+## 8. [Software Quality and Extras](#8-software-quality-and-extras)
+
 
 ***
 
@@ -409,7 +415,7 @@ This milestone represents the culmination of development, including critical bug
 
 ---
 
-# **Code Development**
+## 6. Code Development
 
 ## Sprint 1 - Development
 
@@ -448,7 +454,7 @@ This milestone represents the culmination of development, including critical bug
 
 
 
-# **Functional Test Case Design**
+## 7. Functional Test Case Design
 
 ## 1. Test cases
 
@@ -615,7 +621,7 @@ Test cases are derived directly from the acceptance criteria of each US/FR and o
 
 ---
 
-# **Software Quality & Extras**
+## 8. Software Quality and Extras
 
 ### 1. Naming Standards
 
