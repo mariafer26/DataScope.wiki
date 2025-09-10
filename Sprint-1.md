@@ -772,8 +772,8 @@ jobs:
 
 - All push and pull Requests must pass **flake8**, **black**, and **bandit** checks.  
 - A **branch protection rule** on `main` blocks merging unless:  
-  - ✅ The pipeline is green.  
-  - ✅ At least one peer review approves the PR.  
+  - The pipeline is green.  
+  - At least one peer review approves the PR.  
 
 ### 4. Security Analysis  
 
