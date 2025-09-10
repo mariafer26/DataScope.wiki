@@ -232,3 +232,13 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 ## 2. Testing and error execution
 
 ## 3. Connection HU-CPErrors
+
+# **Software Quality**
+
+## 1. Appointment Standard
+
+## 2. Static code analysis
+
+## 3. Branching stategy
+
+## 4. Pipeline
