@@ -125,6 +125,15 @@ The current stage, where the focus is on expanding the platform’s flexibility 
 
 ### Mission and Vision
 
+### Mission
+Our mission is to make data analysis accessible, providing small and medium-sized organizations, foundations, and educational environments with an intuitive tool that transforms information into knowledge without the need for specialized technical skills.
+With DataScope, anyone can ask questions in natural language and receive clear answers, accompanied by understandable metrics and visualizations, making it easier to make informed decisions and use data strategically in everyday activities.
+
+### Vision
+We envision ourselves as an accessible and reliable Business Intelligence platform, recognized for simplifying the way users interact with their data.
+In the long term, we aim to establish ourselves as a solution that combines cutting-edge technology (AI and interactive visualization) with a simple, secure, accessible, and adaptable user experience, so that organizations of any size can leverage the value of their data to grow, innovate, and create impact.
+
+
 ### Values
 
 
