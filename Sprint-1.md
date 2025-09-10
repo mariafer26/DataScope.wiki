@@ -88,15 +88,19 @@ DataScope’s target market is primarily comprised of:
 
 ### Competition
 
+There are various solutions for data analysis and business intelligence (BI) on the market today, including tools such as Power BI, Tableau, Google Looker Studio, and advanced spreadsheets such as Excel and Google Sheets. These platforms offer a high level of functionality and visualization, but they have significant limitations for our business's target audience.
+
+Our solution differs from these alternatives because it combines accessibility, simplicity, and low cost. Through a conversational approach in natural language, it allows users to interact directly with their data without the need for SQL or advanced statistics knowledge. In addition, it is specifically designed for SMEs, foundations, and universities, sectors that are typically underserved by traditional platforms due to their high costs or complexity. The application not only returns tables with query results, but also generates automatic statistics and visualizations tailored to the type of question, democratizing data analysis and allowing more organizations to leverage their information to make better decisions.
+
 ### Short- and Long-Term Objectives
-### Short-Term Goals
+#### Short-Term Goals
 * Finalize integration with external databases: Complete the connection to external databases and table selection, allowing the user to connect to at least one type of external database and select the desired table. This will increase flexibility. (3 weeks)
 
 * Strengthen security and user management: Implement role management and password recovery. The system will distinguish between admin and user roles and support email-based recovery. (5 weeks)
 
 * Improve data export and reporting: Finish the function to export results to PDF, including charts and tables. The system will generate a valid PDF with at least one query exported with a table and a chart, enabling users to share and document their results. (3 weeks)
 
-### Long-Term Goals
+#### Long-Term Goals
 * Scalability and robustness in data integration: Expand support to multiple data sources (PostgreSQL, MySQL, SQL Server, Google Sheets) and allow for seamless switching between them.
 
 * Optimization of user experience and advanced visualization: Implement interactive and advanced visualizations (dashboards, dynamic filters) and allow users to save queries/analyses as favorites, using libraries like Plotly/Dash.
