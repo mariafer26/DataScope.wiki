@@ -407,13 +407,13 @@ This milestone represents the culmination of development, including critical bug
 - Full PDF export experience.
 - Advanced dashboards (filters, cross-charts).
 
-# **Code Development**
-
-## 1. Code Development
-
 ---
 
-### Functional Compliance (Sprint 1 → MVP1)
+# **Code Development**
+
+## Sprint 1 - Development
+
+### 1. Functional Compliance (Sprint 1 → MVP1)
 
 **Planned User Stories in Sprint 1:**
 
@@ -430,7 +430,6 @@ This milestone represents the culmination of development, including critical bug
 
 **Conclusion:** MVP1 delivers most critical features according to what was assigned from the planning phase. Persistent sessions and LLM→SQL conversion require improvements in Sprint 2.
 
----
 
 ### 2. Technical Development Management
 
@@ -614,11 +613,9 @@ Test cases are derived directly from the acceptance criteria of each US/FR and o
 - Each AC has at least one associated TC.
 - Issues include the affected US/FR and TC in their title or tags (e.g., `area:auth`, `area:upload`, etc.).
 
-
+---
 
 # **Software Quality**
-
----
 
 ### 1. Naming Standards
 
@@ -629,7 +626,7 @@ Test cases are derived directly from the acceptance criteria of each US/FR and o
 - **Documentation**:
   - A section in this Wiki explains the naming conventions followed and their benefits: readability, ease of collaboration, and alignment with Python best practices.
 
----
+
 
 ### 2. Static Code Analysis
 
