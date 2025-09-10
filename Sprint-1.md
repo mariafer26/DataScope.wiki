@@ -799,3 +799,7 @@ By embedding **bandit** directly into the pipeline, the project ensures that cod
 * https://www.founderjar.com/big-data-statistics/
 * https://dataladder.com/es/el-impacto-de-la-mala-calidad-de-los-datos-riesgos-retos-y-soluciones/
 * https://chat.openai.com/
+* https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/
+* https://black.readthedocs.io/en/stable/
+* https://flake8.pycqa.org/en/latest/
+* https://bandit.readthedocs.io/en/latest/
