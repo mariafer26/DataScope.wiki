@@ -139,7 +139,31 @@ In the long term, we aim to establish ourselves as a solution that combines cutt
 
 
 ### Values
+DataScope exists to make data analysis accessible for organizations without specialized staff. These values guide the product and the way we work.
 
+#### Accessibility first
+We build for non-technical users. Interfaces, wording, and defaults must be understandable without SQL or analytics skills.  
+**In practice:** simple upload flow, clear empty states, descriptive errors, and examples directly in the UI.
+
+#### Clarity over complexity
+Results should be immediately actionable: a readable table, basic statistics (mean, median, min, max), and a suggested chart when it helps.  
+**In practice:** opinionated defaults instead of exposing raw technical options.
+
+#### Data privacy & security
+User data belongs to users. We protect it with role-based access, per-user isolation, and safe query execution.  
+**In practice:** least-privilege defaults, secure credential handling, SQL-injection protection, and activity logging.
+
+#### Reliability you can trust
+The platform should “just work,” especially for small teams with limited resources.  
+**In practice:** tests for core flows (upload → validate → query → results), error handling, and transparent messages when something goes wrong.
+
+#### Continuous learning
+We iterate based on real usage and feedback.  
+**In practice:** weeklies, issue triage, and small, frequent improvements.
+
+#### Integrity & transparency
+We do not over-promise or “fake” results.  
+**In practice:** if a question can’t be interpreted, the system explains why and suggests a valid alternative.
 
 ***
 
