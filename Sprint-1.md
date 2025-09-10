@@ -45,6 +45,9 @@
 - [Security Analysis](#4-security-analysis)
 
 ## 9. [Meetings Evidence](#9-meetings-evidence)
+
+## 10. [Sources and References](#10-sources-and-references)
+
 ***
 
 # **Business Plan** 
@@ -790,3 +793,9 @@ By embedding **bandit** directly into the pipeline, the project ensures that cod
 - Weeklies Schedule: Tuesday - 5:00PM.
 - Meetings and Communication: Teams, Outlook and WhatsApp Group.
 - Techonolgies: Defined on First and Second Meeting (Previously mentioned).
+
+## 10. Sources and References
+* https://www.gartner.com/en/information-technology/glossary/dark-data
+* https://www.founderjar.com/big-data-statistics/
+* https://dataladder.com/es/el-impacto-de-la-mala-calidad-de-los-datos-riesgos-retos-y-soluciones/
+* https://chat.openai.com/
