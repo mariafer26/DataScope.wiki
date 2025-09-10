@@ -669,3 +669,62 @@ We defined the following project-wide rules:
       migrations,
       .venv,
       env,      
+  ```
+
+- **black** (`pyproject.toml`):  
+  ```toml
+  [tool.black]
+  line-length = 88
+  target-version = ['py311']
+  ```
+
+- **bandit** runs recursively on all Python files:  
+  ```bash
+  bandit -r .
+  ```
+
+
+### 3. Continuous Integration Pipeline   
+We configured a **CI pipeline with GitHub Actions** to automate code quality checks.  
+
+### Workflow File (`.github/workflows/ci.yml`)  
+
+```yaml
+name: CI Pipeline
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'  # Or 3.12 depending on your project
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run flake8 (Linting)
+        run: flake8 .
+
+      - name: Run bandit (Security check)
+        run: bandit -r .
+
+      - name: Run tests
+        run: pytest
+
+```
