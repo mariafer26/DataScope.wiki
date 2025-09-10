@@ -333,6 +333,74 @@ This milestone represents the culmination of development, including critical bug
 
 ## 1. Test cases
 
+All User Stories (US) from Sprint 1 include acceptance criteria and functional test cases (TC) documented in GitHub. Each test case is linked to its corresponding US and traced against its acceptance criteria. The acceptance criteria follow the Given / When / Then format. Here are some examples.
+
+### FR1 – User Registration
+
+- **Successful Registration**  
+  Given the `/register` page, when I enter a valid name, email, and password and submit, then the account is created, a success message is displayed, and the user is redirected to the home page.
+
+- **Form Validations**  
+  Given the `/register` page, when I leave required fields empty or enter invalid formats (e.g., malformed email, short password), then specific error messages are shown per field and the account is not created.
+
+- **Duplicate Email**  
+  Given an already registered email, when I try to register it again, then the system rejects the registration and informs that the email already exists.
+
+- **Persistence and Session**  
+  Given a successful registration, when I log in again, then the user exists in the database and can access the system.
+
+
+### FR2 – Login
+
+- **Valid Login**  
+  Given the `/login` page and a registered user, when I enter valid credentials, then I access the application (home or dashboard) and the session is maintained.
+
+- **Invalid Login**  
+  Given the `/login` page, when I enter incorrect credentials, then an error message is displayed and I remain on the same page.
+
+
+### FR6/FR8 – File Upload and Data Preview
+
+- **Supported Extensions**  
+  Given the `/upload` page, when I upload a valid `.csv` or `.xlsx` file, then the system processes the file and displays a data preview.
+
+- **Consistent Preview**  
+  Given a file with headers and rows, when the preview is rendered, then headers appear as table headers and cells align with their respective columns.
+
+- **Unsupported Format**  
+  Given the `/upload` page, when I try to upload a format other than `.csv` or `.xlsx`, then an error message appears and the file is not processed.
+
+
+### FR17 – Basic Metrics
+
+- **Numeric Column Calculation**  
+  Given a dataset with numeric columns, when the file is processed, then cards are displayed per column showing Mean, Median, Min, Max, and Count, ignoring nulls.
+
+- **Formatting and Rounding**  
+  Given numeric columns with decimals, when metrics are rendered, then values are rounded and use consistent formatting.
+
+
+### FR12 – Display Response to User
+
+- **Tabular Detection**  
+  Given the backend returns a list of dictionaries or a list of lists, when the response is displayed, then a table is rendered with automatic headers.
+
+- **Sorting**  
+  Given a rendered table, when I click on a column header, then the table is sorted ascending/descending by that column.
+
+- **Textual Response**  
+  Given the backend returns a string, when the response is displayed, then it is rendered as a readable text block.
+
+
+### FR10 – Natural Language Question
+
+- **NLQ Input**  
+  Given a field to write a question, when the user submits a valid question (e.g., “Which city has the most records?”), then the backend processes the query.
+
+- **Dual Response**  
+  Given a valid question, when the system responds, then the “answers” output is displayed.
+
+
 ## 2. Testing and error execution
 
 ## 3. Connection HU-CPErrors
