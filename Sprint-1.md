@@ -62,6 +62,31 @@ The problem we solve is the technical barrier that small and medium-sized busine
 DataScope's value proposition lies in democratizing access to data, eliminating the need for technical knowledge and giving any user the ability to quickly obtain clear and reliable information. This makes DataScope an innovative solution that combines artificial intelligence and ease of use, specifically designed for the Colombian and Latin American business context.
 
 ### Founders / Management Team
+## Relevant Experience of the Team
+
+The project team is composed of developers and engineers with solid academic and professional backgrounds. Each member contributes hands-on experience in areas such as:
+
+- **Software Development (Python & Django):** Strong expertise in backend frameworks, database design, and API consumption.  
+- **Frontend Development (HTML, CSS, JavaScript):** Ability to design and implement responsive, user-friendly interfaces.  
+- **DevOps and CI/CD:** Experience with GitHub Actions pipelines, automated testing, and static code analysis to ensure high-quality standards.  
+- **Security Practices:** Knowledge of tools like Bandit and secure coding practices to protect applications from vulnerabilities.  
+- **Agile Methodologies:** Experience applying Scrum and Kanban for iterative development, improving adaptability and collaboration.  
+
+This relevant experience ensures the team can meet technical requirements while also maintaining industry standards in software engineering.
+
+---
+
+## Coherence and Complementarity of Skills
+
+The team’s composition emphasizes balance and complementarity:  
+
+- **Backend & Infrastructure:** Developers specialized in Django and database management guarantee robust and scalable system foundations.  
+- **Frontend & UX:** UI/UX-oriented developers ensure intuitive and visually coherent user experiences.  
+- **Quality & Security:** Dedicated roles for testing, CI/CD pipeline integration, and security scanning strengthen reliability and trustworthiness of the project.  
+- **Project Coordination & Agile Practices:** A management layer that ensures smooth coordination, sprint planning, and alignment of deliverables with project goals.  
+
+This blend of skills creates a coherent, well-rounded team capable of covering the entire lifecycle of the project — from design to deployment and maintenance — ensuring both technical quality and strategic direction.
+
 
 ### Products / Services
 
