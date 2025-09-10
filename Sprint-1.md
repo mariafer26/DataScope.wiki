@@ -33,7 +33,7 @@
 
 ## 6. [Code Development](#6-code-development)
 
-## 7. [Functional Test Case Design] (#7-functional-test-case-design)
+## 7. [Functional Test Case Design](#7-functional-test-case-design)
 
 ## 8. [Software Quality and Extras](#8-software-quality-and-extras)
 
