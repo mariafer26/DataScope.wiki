@@ -170,8 +170,42 @@ We do not over-promise or “fake” results.
 ## 3. Market Analysis
 
 ### Market Research
+#### Goal
+Validate the need for a natural-language data tool for non-technical users in Colombia/LatAm and identify gaps relative to BI and LLM-based tools.
+
+#### Method
+- Desk research of BI and “chat-with-your-data” tools (Power BI, Tableau, Google Looker Studio; Wiz.ai, YData.ai; ChatGPT Code Interpreter).
+- Problem interviews and one early prototype test (08/02/2025) with a target user (feedback: intuitive design; make the upload button more visible; answers easy to understand).
+- Internal review of Sprint-1 behavior across the core flow (upload → preview → metrics → question).
+
+#### Findings
+- **Clear pain:** SMEs, foundations, and schools store data in Excel/relational DBs but rely on scarce/expensive analysts—decisions are delayed and costs rise.
+- **BI adoption barrier:** powerful but complex and costly for small teams; training/setup time is non-trivial.
+- **LLM tools:** strong for ad-hoc analysis but lack direct, safe connectors to user-owned relational databases and raise privacy concerns.
+- **Minimum delightful output:** after a question, users expect a small readable table, basic statistics, and a reasonable default chart.
+- **Local context matters:** Spanish UX, low-friction onboarding, and competitive pricing are decisive in LatAm.
+
+#### Opportunities
+- Win with simplicity + local focus (Spanish UX, pricing, support).
+- Provide secure connectors and transparent SQL execution.
+- Optimize the first 5 minutes: upload → see metrics + chart → ask another question.
+
+#### Risks to manage
+- Strong brand recognition of global BI vendors.
+- Dependency on a single LLM provider (mitigate with backend abstraction and robust error handling).
 
 ### Market Segmentation
+#### Priority segments and fit
+
+| Segment                       | Typical Roles                     | Core Needs                                 | Pain Points                          | Buying Criteria                          | DataScope Fit                                                  |
+|-------------------------------|-----------------------------------|--------------------------------------------|--------------------------------------|------------------------------------------|---------------------------------------------------------------|
+| SMEs (Colombia/LatAm)         | Owner, Ops Lead, Accountant       | Quick answers from Excel/DBs; simple charts; export | No analysts; BI tools feel heavy/expensive | Low learning curve, fast value, fair price | NL questions, auto basic metrics, simple visualizations        |
+| Foundations / NGOs            | Program Director, Grant Manager   | Reporting, donor KPIs, auditable results   | Limited budget/tech staff             | Privacy, traceability, affordability      | Roles, history, PDF export (planned), clear metrics            |
+| Educational administration    | Registrar, Academic Coordinator   | Enrollment/grades/attendance views         | Many spreadsheets, little time        | Ease of use, reliable summaries           | Upload, validate, auto-metrics, visualizations                 |
+| Departments in larger orgs (pilot teams) | Ops/Finance Leads                 | Self-serve insights without IT queue       | IT bottlenecks, long BI setup         | Fast deployment, minimal training         | Browser-based, no heavy stack, secure connectors               |
+
+
+**Primary ICP for GTM:** SMEs and NGOs in LatAm managing CSV/XLSX (aligned with MVP file sizes noted in the project: ~2–50 MB) and small relational DBs, needing fast, trustworthy answers without hiring analysts.
 
 ### Target Customers
 
