@@ -32,11 +32,17 @@
 - [Required Resources](#required-resources)  
 
 ## 6. [Code Development](#6-code-development)
+- [Functional Compliance](#1-functional-compliance)
+- [Technical Development Management](#2-technical-development-management)
+
 
 ## 7. [Functional Test Case Design](#7-functional-test-case-design)
 
 ## 8. [Software Quality and Extras](#8-software-quality-and-extras)
-
+- [Naming Standards](#1-naming-standards)
+- [Static Code Analysis](#2-static-code-analysis)
+- [Continuous Integration Pipeline](#3-continuous-integration-pipeline)
+- [Security Analysis](#4-security-analysis)
 
 ***
 
