@@ -220,9 +220,44 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 
 # **Code Development**
 
-## 1. Functional compliance
+## 1. Code Development
 
-## 2. Technical development management
+---
+
+### Functional Compliance (Sprint 1 → MVP1)
+
+**Planned User Stories in Sprint 1:**
+
+| FR     | Name                               | Status         | Notes                                           |
+|--------|------------------------------------|----------------|------------------------------------------------|
+| FR1    | User Registration                  | Completed      | Functional registration, data stored correctly |
+| FR2    | User Login                         | Completed      | Successful login and redirection to dashboard  |
+| FR6    | Upload CSV/XLSX Files              | Completed      | Files are uploaded and processed successfully  |
+| FR8    | Tabular Structure Validation       | Completed      | Empty/invalid files rejected with error message|
+| FR10   | Natural Language Questions         | Completed      | Input field and backend integration working, and excels analysis|
+| FR11   | SQL Conversion (LLM)               | Partial        | Works for simple queries; needs improvement for complex cases|
+| FR12   | Display Response to User           | Completed      | Results shown in formatted table with the responses storaged |
+| FR17   | Automatic Basic Metrics            | Completed      | Mean, median, max, min displayed for numerics in a clean organized table |
+
+**Conclusion:** MVP1 delivers most critical features according to what was assigned from the planning phase. Persistent sessions and LLM→SQL conversion require improvements in Sprint 2.
+
+---
+
+### 2. Technical Development Management
+
+- **Version Control with Git**  
+  Main branch `master` holds MVP1; development occurs in `main/...`  branches under GitHub Flow, also, each of the member via git can pull and push from their local branches.
+
+- **Repository Integrity**  
+  All MVP1 code is present in `master`, including `requirements.txt`, Django setup, static files, and others.
+
+- **Commit Convention**  
+  Not all, but some of the messages use prefixes such as `feat:`, `fix:`, `refactor:` for consistency and easier analysis and evaluation of errors. But also is a improvement goal for the next sprint.
+
+- **Pull Requests & Code Reviews**  
+  Merges only happen through PRs with revisions on each weeklie and internal meetings.
+
+
 
 
 # **Functional Test Case Design**
