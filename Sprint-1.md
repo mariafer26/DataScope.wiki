@@ -619,13 +619,24 @@ Test cases are derived directly from the acceptance criteria of each US/FR and o
 
 ### 1. Naming Standards
 
-- **Adherence to Python community standards**:
-  - Follows **PEP 8** with `snake_case` for functions/variables and `CamelCase` for classes.
-  - File names such as `manage.py`, `requirements.txt`, and folder names maintain clarity and consistency.
+**Adherence to Python and Django Community Standards**
 
-- **Documentation**:
-  - A section in this Wiki explains the naming conventions followed and their benefits: readability, ease of collaboration, and alignment with Python best practices.
+The project follows the **PEP 8 style guide**, which is the official Python Enhancement Proposal defining naming and formatting standards for Python code. Adhering to PEP 8 ensures that code is:
 
+- **Readable**: Developers across teams can quickly understand variable names, functions, and class responsibilities without ambiguity.  
+- **Consistent**: Codebases that follow PEP 8 look uniform, which lowers the cognitive load when navigating files or reviewing pull requests.  
+- **Maintainable**: Following community standards ensures that new developers (even those unfamiliar with this specific project) can onboard faster.  
+
+Examples of naming conventions observed in the codebase:  
+- **Functions and variables** use `snake_case` (e.g., `def get_data():`, `uploaded_file`).  
+- **Classes** use `CamelCase` (e.g., `class DataProcessor:`).  
+- **Constants** (when used) follow `UPPER_CASE` (e.g., `MAX_UPLOAD_SIZE`).  
+- **File and module names** are lowercase with underscores when necessary (e.g., `manage.py`, `urls.py`, `settings.py`).  
+- **Django-specific conventions**:
+  - Models are singular and use `CamelCase` (e.g., `class Report(models.Model):`).
+  - Templates and static files follow descriptive, lowercase file naming (e.g., `dashboard.html`, `main.css`).  
+
+These alignments demonstrate **clear adherence not only to Python PEP 8 but also to Django’s official guidelines**, which build upon PEP 8 to encourage predictable naming for models, apps, and views. This is critical when scaling the project or integrating with third-party Django apps, since the patterns will already match community expectations.
 
 
 ### 2. Static Code Analysis
