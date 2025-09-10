@@ -311,8 +311,6 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 - **Local focus**: designed with the specific needs and limitations of Latin American organizations in mind.  
 - **Innovation**: combines simplicity and precision through the use of an LLM tailored for business data.  
 
-### Product Life Cycle
-
 
 ***
 
