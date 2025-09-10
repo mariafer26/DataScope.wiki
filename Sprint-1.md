@@ -2,8 +2,6 @@
 
 ##  Table of Contents 
 
-# **Business Plan**
-
 ## 1. [Executive Summary](#1-executive-summary)
 - [Business description](#business-description)  
 - [Founders / Management Team](#founders--management-team)  
@@ -35,6 +33,8 @@
 
 
 ***
+
+# **Business Plan** 
 
 ## 1. Executive Summary
 
