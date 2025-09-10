@@ -342,8 +342,70 @@ The incorporation of results tables, interactive graphs, and automatic statistic
 This milestone represents the culmination of development, including critical bug fixes, technical documentation, and deployment in a production environment. It culminates with the official presentation of the final version of the application, ready for adoption by users.
 
 ### Required Resources
+#### People
 
+- **Backend Developer (Django, pandas).**  
+  *Why:* file ingestion, validation, NL→SQL integration, query execution, and basic metrics (FR17 delivered).
 
+- **Frontend/UI (Bootstrap).**  
+  *Why:* clean upload flow, readable tables, metrics blocks, and simple charts; responsive layout.
+
+- **LLM/NLP Integrator.**  
+  *Why:* prompt design, safe SQL generation, and helpful error messaging/fallbacks.
+
+- **QA/Tester.**  
+  *Why:* validate core flows (upload → preview → metrics → question), negative cases, and usability feedback.
+
+- **DevOps (part-time).**  
+  *Why:* environment setup, secrets, logging; simple CI to run tests and lint checks.
+
+#### Technology & Services
+
+- **Web stack:** Django (current MVP with templates + Bootstrap).  
+  *Justification:* fast iteration for auth, views, and forms.
+
+- **Data/compute:** pandas, openpyxl/xlrd for CSV/XLSX; SQL connectors (e.g., psycopg2/MySQL client) per the architecture.  
+  *Justification:* robust tabular processing and DB connectivity.
+
+- **Relational DB (PostgreSQL/MySQL).**  
+  *Justification:* store users/roles, histories, saved analyses.
+
+- **LLM API (OpenAI, via server-side integration).**  
+  *Justification:* NL→SQL translation with controlled execution.
+
+- **Charts:** Chart.js or Plotly (as planned in architecture).  
+  *Justification:* clear visual defaults for non-technical users.
+
+- **Export:** WeasyPrint or ReportLab (planned).  
+  *Justification:* PDF reporting for sharing/audits.
+
+- **Hosting:** small cloud VM/container runtime sized to current load (projected 2–4 concurrent users, files around 2–50 MB).  
+  *Justification:* matches non-functional requirements already defined.
+
+- **CI/CD:** GitHub Actions for tests and lint.  
+  *Justification:* keep MVP stable as the team commits.
+
+#### Security & Compliance
+
+- Secrets management (API keys, DB credentials).
+- Role-based access and per-user data isolation.
+- SQL-injection protection and safe execution.
+- Activity logs for key actions (login, uploads, queries).
+
+#### Deliverables already in Sprint 1 (MVP1)
+
+- CSV/XLSX upload & validation (FR6, FR8).
+- Data preview + basic statistics (FR17: mean, median, min, max).
+- Natural-language question input and NL→SQL execution for simple cases (FR10, FR11 partial).
+- Formatted results (tables; basic visuals planned/initial).
+- Auth: registration and login (FR1, FR2).
+- History groundwork (as per architecture/plan).
+
+#### Out of scope for Sprint 1 (planned next)
+
+- Additional external DB connectors beyond the first supported engine.
+- Full PDF export experience.
+- Advanced dashboards (filters, cross-charts).
 
 # **Code Development**
 
