@@ -248,6 +248,29 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 
 ### Key Milestones
 
+The development is expected to take approximately 4 months:
+
+**1. Month 1 – Planning and design**
+* Definition of functional and technical requirements.
+* Design of the application architecture (backend in Django, frontend in Bootstrap, integration with LLM).
+* Development of initial interface prototypes.
+
+**2. Month 2 – Start of implementation**
+* Development of the data intake module (Excel/CSV upload and connection to relational databases).
+* Integration of the natural language engine to convert questions into SQL.
+* First functional prototype with data loading.
+
+**3. Month 3 – Sprint 2 delivery**
+* Initial visualization of results in tables.
+* Implementation of automatic graphs and statistics.
+* Implementation of more LLMs.
+
+**4. Month 4 – Final delivery**
+* Correction of critical errors.
+* Deployment in production environment.
+* Technical documentation.
+* Presentation of the final version of the application.
+
 ### Required Resources
 
 
