@@ -1,6 +1,8 @@
 #  DataScope Project Wiki
 
-##  Table of Contents - Business Plan
+##  Table of Contents 
+
+# **Business Plan**
 
 ## 1. [Executive Summary](#1-executive-summary)
 - [Business description](#business-description)  
@@ -216,5 +218,17 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 
 
 
+# **Code Development**
+
+## 1. Functional compliance
+
+## 2. Technical development management
 
 
+# **Functional Test Case Design**
+
+## 1. Test cases
+
+## 2. Testing and error execution
+
+## 3. Connection HU-CPErrors
