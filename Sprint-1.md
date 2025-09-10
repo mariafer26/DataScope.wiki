@@ -44,6 +44,7 @@
 - [Continuous Integration Pipeline](#3-continuous-integration-pipeline)
 - [Security Analysis](#4-security-analysis)
 
+## 9. [Meetings Evidence](#9-meetings-evidence)
 ***
 
 # **Business Plan** 
@@ -761,4 +762,9 @@ The project integrates **bandit** into the CI workflow. This ensures that every 
 
 By embedding **bandit** directly into the pipeline, the project ensures that code with potential vulnerabilities is detected **before merging to main**.  
  
+
+## 9. Meetings Evidence
+Weeklie: 9/9/2025
+<img width="921" height="501" alt="image" src="https://github.com/user-attachments/assets/dc165d15-8a4d-4ce0-b533-62004b014ed7" />
+
 
