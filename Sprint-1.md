@@ -288,11 +288,26 @@ DataScope overcomes these barriers with a **conversational platform** that enabl
 
 ## 3. Connection HU-CPErrors
 
+
+
 # **Software Quality**
 
-## 1. Appointment Standard
+---
 
-## 2. Static code analysis
+### 1. Naming Standards
+
+- **Adherence to Python community standards**:
+  - Follows **PEP 8** with `snake_case` for functions/variables and `CamelCase` for classes.
+  - File names such as `manage.py`, `requirements.txt`, and folder names maintain clarity and consistency.
+
+- **Documentation**:
+  - A section in this Wiki explains the naming conventions followed and their benefits: readability, ease of collaboration, and alignment with Python best practices.
+
+---
+
+### 2. Static Code Analysis
+
+
 
 ## 3. Branching stategy
 
