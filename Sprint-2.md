@@ -51,7 +51,7 @@
 
 ### Usability Test Planning
 
-## 2.1 Planning Usability Tests with End Users
+### 2.1 Planning Usability Tests with End Users
 
 The goal of this protocol is to plan and structure the usability tests that will be conducted with the system’s final users during **Sprint 3**. The purpose is to evaluate how intuitive, efficient, and satisfying the user experience is when interacting with the system.
 
