@@ -35,6 +35,19 @@
 
 ### Pre-Operation Budget
 
+| **Category** | **Own funds (Team)** | **Other sources (specify)** | **Total (COP)** |
+|---------------|----------------------|-----------------------------|-----------------|
+| **Personnel** | $5,000,000 | — | $5,000,000 |
+| **Equipment** | $2,000,000 | — | $2,000,000 |
+| **Software** | $3,000,000 | — | $3,000,000 |
+| **Materials** | $500,000 | — | $500,000 |
+| **Field activities** | — | — | — |
+| **Bibliographic material** | $300,000 | — | $300,000 |
+| **Publications / Software registration** | $1,200,000 | — | $1,200,000 |
+| **Technical services** | $2,500,000 | — | $2,500,000 |
+| **Travel** | $500,000 | — | $500,000 |
+| **TOTAL** | — | — | **$15,000,000 COP** |
+
 ### Operational Budget
 
 ### Product or Service Type and Unit Price
