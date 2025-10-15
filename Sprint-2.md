@@ -362,8 +362,8 @@ FR22 – Responsive Web Interface | Manual | Verified through exploratory testin
 
 ## 5. Extras
 ### Static Code Analysis Fixes
-### Pull Request Testing Enforcement
-### Code Coverage Monitoring
+From the extras we were able to fix some of the errors on the pipeline without including bandir for the check, took this solution because of the previous implementation with Flake and Black, also with code structure reviewing.
+You can check the pipeline state on the master (principal) branch.
 
 
 ## 6. Meetings Evidence
