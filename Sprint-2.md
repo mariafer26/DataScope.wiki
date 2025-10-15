@@ -55,6 +55,26 @@ All funding comes from the founding team’s own resources.
 
 ### Operational Budget
 
+#### Fixed Costs
+
+| **Category** | **Monthly Value (COP)** |
+|---------------|--------------------------|
+| Hosting and servers | $200,000 |
+| Maintenance and support | $150,000 |
+| Licenses and software services | $100,000 |
+| Marketing and digital advertising | $150,000 |
+| Other administrative expenses | $50,000 |
+| **Total monthly** | **$650,000 COP** |
+
+#### Variable Costs
+
+| **Category** | **Cost per user/client (COP)** |
+|---------------|--------------------------------|
+| Data processing and storage | $3,000 |
+| Customer support and service | $2,000 |
+| Transactional or external API costs | $1,000 |
+| **Total variable per user** | **$6,000 COP** |
+
 ### Product or Service Type and Unit Price
 
 ### First-Year Projection
