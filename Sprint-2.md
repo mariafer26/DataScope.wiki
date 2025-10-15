@@ -355,7 +355,7 @@ FR17 – Basic Statistics Calculation | Integration | Verifies computation of me
 FR18 – Export to PDF | Integration | Confirms correct PDF generation and file download.
 FR22 – Responsive Web Interface | Manual | Verified through exploratory testing on multiple devices.
 
-<img width="991" height="393" alt="image" src="https://github.com/user-attachments/assets/3da07980-8531-4444-a4a7-a01df33dc357" />
+<img width="985" height="609" alt="image" src="https://github.com/user-attachments/assets/d57df745-f280-43ed-99f2-55111d1e6cd2" />
 <img width="497" height="530" alt="image" src="https://github.com/user-attachments/assets/c9806ca4-9088-4497-a61c-a53791f9a01e" />
 
 
