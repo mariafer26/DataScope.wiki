@@ -48,6 +48,11 @@
 | **Travel** | $500,000 | — | $500,000 |
 | **TOTAL** | — | — | **$15,000,000 COP** |
 
+**Summary:**  
+The pre-operational budget includes the total investment required to develop and launch *DataScope*.  
+This amount covers MVP development, technological infrastructure (servers, domains, licenses), technical consulting, and initial marketing actions.  
+All funding comes from the founding team’s own resources.
+
 ### Operational Budget
 
 ### Product or Service Type and Unit Price
