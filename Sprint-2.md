@@ -38,6 +38,70 @@
 ## 1. Updated Business Plan
 ### Marketing and Sales Strategy
 
+DataScope continues to prioritize simplicity: allowing users to ask questions about files (Excel/CSV) or relational databases and receive ready-to-share tables, metrics, databases, and PDFs.
+
+##  Target Audience
+
+Immediate focus:
+- Small and medium-sized service/retail businesses
+- Nonprofits and foundations
+- Academic departments
+
+These groups currently rely on Excel and need fast answers without a technical team.
+
+## Market Strategy
+
+We’ll combine:
+- **Bilingual content** (Spanish and English):
+  - Guides
+  - Real-world case studies
+  - Monthly webinars
+
+- **Direct outreach** led by our team:
+  - Email sequences
+  - 20-minute demos
+  - 14-day free trial
+
+- **Strategic partnerships** with universities and integrators acting as referrers in exchange for a referral fee.
+
+## Landing Page & Onboarding
+
+Landing page highlights:
+- “Try for free” CTA
+- Short explainer video
+- Customer testimonials
+
+Guided onboarding flow:
+1. Upload file  
+2. View metrics  
+3. Link another database  
+4. Get answers  
+5. Download PDF
+
+## Key Metrics
+
+We’ll measure three key moments:
+- **Sign-up**
+- **Activation** (first file + first question)
+- **Conversion to paid**
+
+##  Marketing Tactics
+
+- Low-budget search campaigns:
+  - “Analyze Excel without coding”
+  - “NL→SQL queries”
+
+- Referral program with extra days for recommendations
+
+##  Budget Allocation
+
+Marketing budget includes:
+- Ads
+- Email and landing page tools
+- Webinar logistics
+
+Infrastructure and LLM costs are reflected under **Operations/COGS**.
+
 ### Pre-Operation Budget
 
 | **Category** | **Own funds (Team)** | **Other sources (specify)** | **Total (COP)** |
