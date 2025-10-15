@@ -295,6 +295,70 @@ Follow the link and the instructions available in the README.md file.
 ## 4. Automated Software Testing | Demo
 
 ### Testing Strategy
+<p>This document describes the automated testing strategy implemented in the <em>DataScope</em> project to ensure software quality, reliability, and correct system behavior.<br>
+All delivered functionalities are covered by at least one automated test, following the Sprint 2 – MVP v2 evaluation criteria.</p>
+<hr>
+<h3>Testing Environment</h3>
+<ul>
+<li>
+<p><strong>Framework:</strong> Django 4.2.16</p>
+</li>
+<li>
+<p><strong>Testing Library:</strong> pytest 8.4.2 + pytest-django</p>
+</li>
+<li>
+<p><strong>Coverage Tool:</strong> coverage.py (XML and terminal output)</p>
+</li>
+<li>
+<p><strong>Security &amp; Quality Tools:</strong> bandit, flake8, black</p>
+</li>
+<li>
+<p><strong>Automation:</strong> GitHub Actions CI/CD workflow (<code inline="">.github/workflows/ci.yml</code>)</p>
+</li>
+</ul>
+<p>A virtual environment (<code inline="">.venv</code>) isolates dependencies and ensures test reproducibility.</p>
+<hr>
+<h3>Continuous Integration (CI/CD)</h3>
+<p>Automated tests and quality checks are executed on every <strong>push</strong> or <strong>pull request</strong> through GitHub Actions.<br>
+The workflow performs the following steps:</p>
+<ol>
+<li>
+<p>Set up Python and dependencies.</p>
+</li>
+<li>
+<p>Run static code analysis (<code inline="">flake8</code>, <code inline="">bandit</code>).</p>
+</li>
+<li>
+<p>Execute all tests (<code inline="">pytest</code>).</p>
+</li>
+<li>
+<p>Generate coverage reports (<code inline="">coverage.xml</code>).</p>
+</li>
+<li>
+<p>Optionally upload results to Codecov if <code inline="">CODECOV_TOKEN</code> is configured.</p>
+</li>
+</ol>
+<h3>Implemented Automated Tests</h3>
+<p>All core features from Sprints 1 and 2 are now covered by automated tests.<br>
+The following table summarizes the testing coverage according to the required format.</p>
+
+Functionality (FR) | Type of Test | Justification
+-- | -- | --
+FR1 – User Registration | Integration (Functional Flow) | Validates correct user registration and rejection of invalid data.
+FR2 – User Login / Logout | Integration | Confirms that session management works properly.
+FR4 – Role Management (Admin / Standard) | Access Control | Ensures that standard users cannot access admin views.
+FR6 – CSV/XLSX Upload | Unit + Integration | Tests file validation, upload, and parsing logic.
+FR8 – Tabular Structure Validation | Integration | Ensures that uploaded files contain valid columns and rows.
+FR10 – Natural Language Question Input | Unit | Validates reception and preprocessing of user questions.
+FR11 – Automatic SQL Query Generation | Unit (Mocked AI Call) | Tests LLM integration logic without calling the API.
+FR17 – Basic Statistics Calculation | Integration | Verifies computation of mean, median, max, and min values.
+FR18 – Export to PDF | Integration | Confirms correct PDF generation and file download.
+FR22 – Responsive Web Interface | Manual | Verified through exploratory testing on multiple devices.
+
+<img width="991" height="393" alt="image" src="https://github.com/user-attachments/assets/3da07980-8531-4444-a4a7-a01df33dc357" />
+<img width="497" height="530" alt="image" src="https://github.com/user-attachments/assets/c9806ca4-9088-4497-a61c-a53791f9a01e" />
+
+
 
 ## 5. Extras
 ### Static Code Analysis Fixes
