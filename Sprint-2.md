@@ -171,11 +171,19 @@ Evaluate the ease of use, clarity, and efficiency of the system’s user interfa
 ***
 
 
-## 3. Code Development | Demo
+## 3. Code Development | Demo and Documentation
+Follow the link and the instructions available in the README.md file. 
+[DeataScope Repository](https://github.com/mariafer26/DataScope/tree/main)
 
 ### Backlog Update
 
-### App Documentation
+[Backlog Link](https://github.com/users/mariafer26/projects/4/views/2)
+
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/2b2321bc-0c40-4490-bf20-df3ca25e72ef" />
+---
+
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/eb099a12-718e-4cea-bdb6-9d458ca100bf" />
+
 
 ***
 
