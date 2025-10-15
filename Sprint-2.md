@@ -150,6 +150,17 @@ Fixed costs include infrastructure, support, marketing, and software licenses, e
 Variable costs depend directly on the number of active users, representing cloud data usage, support workload, and third-party API expenses.
 
 ### Product or Service Type and Unit Price
+The **Unit Price** is defined as one organization with a monthly recurring subscription (MRR). Plans differ based on enabled features and support level. The available plans are:
+- **Basic Subscription**
+- **Professional Subscription**
+- **Enterprise Plan**
+- **Custom Deployment / License**
+
+### Commercial Notes
+
+- Prices are listed in **COP** (Colombian Pesos), per organization/month (MRR).
+- The **Custom Deployment / License** is a **one-time, non-recurring payment**.
+- **Prepaid annual** and **volume discounts** are available upon negotiation.
 
 ### First-Year Projection
 
