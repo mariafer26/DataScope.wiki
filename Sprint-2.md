@@ -89,8 +89,39 @@ Variable costs depend directly on the number of active users, representing cloud
 
 ### First-Year Projection
 
+**Product / Service Description:**
+DataScope is an AI-powered web platform that enables organizations to query and visualize data from spreadsheets or databases using natural language — without requiring SQL or technical knowledge.
+
+**Pricing Model:**
+The prices are adjusted to the Latin American market, offering accessible plans for SMEs, foundations, and organizations in Colombia.
+| **Product or Service**         | **Value per Unit or Client (COP/month)** | **Description** |
+|--------------------------------|------------------------------------------|-----------------|
+| Basic Subscription             | $100,000                                 | Access to data upload, basic queries, and table visualization. |
+| Professional Subscription      | $200,000                                 | Includes natural language queries, charts, statistics, and PDF export. |
+| Enterprise Plan                | $400,000                                 | Custom integrations (PostgreSQL, MySQL), role management, and technical support. |
+| Custom Deployment / License    | $800,000 (one-time)                      | On-premise installation and advanced analytics setup. |
+
+
+### Projection for the First Year of Operation (COP)
+
+
+| **Month** | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** | **12** |
+|------------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|
+| **Estimated Clients / Subscriptions** | 5 | 10 | 20 | 30 | 45 | 60 | 80 | 100 | 130 | 160 | 190 | 220 |
+| **Revenue (COP)** | 500,000 | 1,000,000 | 2,000,000 | 3,000,000 | 4,500,000 | 6,000,000 | 8,000,000 | 10,000,000 | 13,000,000 | 16,000,000 | 19,000,000 | 22,000,000 |
+| **Expenses (COP)** | 3,200,000 | 3,600,000 | 4,000,000 | 4,800,000 | 5,200,000 | 5,600,000 | 6,000,000 | 6,400,000 | 6,800,000 | 7,200,000 | 7,600,000 | 8,000,000 |
+| **Total (Profit / Loss)** | -2,700,000 | -2,600,000 | -2,000,000 | -1,800,000 | -700,000 | +400,000 | +2,000,000 | +3,600,000 | +6,200,000 | +8,800,000 | +11,400,000 | +14,000,000 |
+
+
+
+
 ### Balance and Break-Even Analysis
 
+<img width="2000" height="1200" alt="image" src="https://github.com/user-attachments/assets/13c3adc9-1553-40e4-8495-a38225900419" />
+
+
+**Break-even point: Between months 5 and 6, when total revenue begins to exceed expenses.**
+**First profitable month: Month 6, showing stable growth from that point onward**
 
 ***
 
