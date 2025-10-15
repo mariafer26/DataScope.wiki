@@ -28,6 +28,12 @@
 - [Pull Request Testing Enforcement](#pull-request-testing-enforcement)  
 - [Code Coverage Monitoring](#code-coverage-monitoring) 
 
+## 6. [Meetings Evidence](#6-meetings-evidence)
+
+## 7. [Agreements Update](#7-agreements-update)
+
+## 8. [Sources and References](#10-sources-and-references)
+
 ***
 
 ## 1. Updated Business Plan
@@ -217,7 +223,7 @@ Evaluate the ease of use, clarity, and efficiency of the system’s user interfa
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/04092cf3-37d4-45d3-b085-183c1c6d4be5" />
 ---
 
-### 7. Agreements Update:
+### 7. Agreements Update
 - Weeklies Frequency: Every 15 days (Twice or Three a Month).
 - Weeklies Schedule: Tuesday - 9:30AM.
 - Meetings and Communication: Teams, Outlook and WhatsApp Group.
