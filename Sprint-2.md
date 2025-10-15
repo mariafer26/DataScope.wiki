@@ -75,6 +75,11 @@ All funding comes from the founding team’s own resources.
 | Transactional or external API costs | $1,000 |
 | **Total variable per user** | **$6,000 COP** |
 
+**Summary:**  
+The operational budget defines the monthly costs necessary to maintain and scale *DataScope*.  
+Fixed costs include infrastructure, support, marketing, and software licenses, ensuring platform stability and visibility.  
+Variable costs depend directly on the number of active users, representing cloud data usage, support workload, and third-party API expenses.
+
 ### Product or Service Type and Unit Price
 
 ### First-Year Projection
