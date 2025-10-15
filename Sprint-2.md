@@ -51,6 +51,74 @@
 
 ### Usability Test Planning
 
+## 2.1 Planning Usability Tests with End Users
+
+The goal of this protocol is to plan and structure the usability tests that will be conducted with the system’s final users during **Sprint 3**. The purpose is to evaluate how intuitive, efficient, and satisfying the user experience is when interacting with the system.
+
+These tests will **not yet be executed** — this phase focuses only on **planning** based on the official “Usability Testing Protocol” reference. 
+
+---
+
+### Objective
+
+Evaluate the ease of use, clarity, and efficiency of the system’s user interface for real end users. The test will focus on identifying potential usability issues and areas for improvement before deployment.
+
+---
+
+### Target Users
+
+| Role | Profile Description | Level of Experience | Estimated Participants |
+|------|----------------------|--------------------|------------------------|
+| End Users (Primary) | Individuals who will use the system on a daily basis to manage and visualize information. | Medium (Familiar with web interfaces) | 4–6 |
+| Admin / Manager (Secondary) | Users with access to administrative features (data management, validation). | High (Tech-savvy) | 2–3 |
+
+---
+
+### Test Scenarios
+
+| ID | Scenario Description | Expected Action | Success Criteria |
+|----|----------------------|-----------------|------------------|
+| S1 | Log in to the system with valid credentials. | User accesses the system without errors. | Login completed in less than 30 seconds. |
+| S2 | Navigate to the main dashboard and access relevant sections. | User finds and interacts with navigation menus easily. | 90% of users locate target sections without external help. |
+| S3 | Edit or update a data record. | User successfully updates a record and saves changes. | Task completed in less than 2 minutes without confusion. |
+| S4 | Interpret information displayed in tables or charts. | User correctly understands key data points. | At least 80% of users interpret information correctly. |
+| S5 | Logout process. | User logs out successfully. | Task completed in less than 20 seconds. |
+
+---
+
+### Metrics to be Collected
+
+| Metric | Description | Evaluation Method |
+|---------|--------------|------------------|
+| Task Success Rate | Percentage of successfully completed tasks. | Observation & logs |
+| Time on Task | Time taken to complete each task. | Stopwatch / system logs |
+| Error Rate | Number of mistakes or failed attempts. | Observation |
+| User Satisfaction | Qualitative feedback on ease of use. | Post-test questionnaire |
+| Navigation Efficiency | Number of clicks or steps per task. | Observation / heatmap tools |
+
+---
+
+### Testing Logistics
+
+| Item | Description |
+|------|--------------|
+| **Phase** | Sprint 3 (Execution phase) |
+| **Duration per Session** | ~30 minutes |
+| **Location** | Remote via video call and screen sharing (or in-person if available) |
+| **Tools** | Screen recorder, observation form, post-test survey |
+| **Facilitator** | Usability testing coordinator (project team) |
+| **Observers** | 1–2 developers or designers taking notes |
+
+---
+
+###  Deliverables (After Sprint 3 Execution)
+
+- **Usability Test Report:** Consolidated results of all user sessions.  
+- **Identified Usability Issues:** List of problems prioritized by severity.  
+- **Recommendations:** Proposals for UI/UX improvements before final deployment.  
+- **Updated Prototype:** Improved interface incorporating user feedback.
+
+
 ***
 
 
