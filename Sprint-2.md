@@ -15,8 +15,7 @@
 
 
 ## 3. [Code Development | Demo](#3-code-development--demo)
-- [Backlog Update](#backlog-update)  
-- [App Documentation](#app-documentation)  
+- [Backlog Update](#backlog-update)   
 
 
 ## 4. [Automated Software Testing | Demo](#4-automated-software-testing--demo)
