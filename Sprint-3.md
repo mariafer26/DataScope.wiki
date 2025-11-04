@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Updated Business Plan {#updated-business-plan}
+## 1. Updated Business Plan 
 
 ### Risks and Contingencies 
 
