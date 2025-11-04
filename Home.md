@@ -13,3 +13,7 @@ https://github.com/mariafer26/DataScope/wiki/Sprint-1
 # 3. Sprint 2.
 
 https://github.com/mariafer26/DataScope/wiki/Sprint-2
+
+# 4. Sprint 3.
+
+https://github.com/mariafer26/DataScope/wiki/Sprint-3
