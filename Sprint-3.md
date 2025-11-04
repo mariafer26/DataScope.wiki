@@ -11,15 +11,15 @@
 
 ### Risks and Contingencies
 
-**Objetivo:** Identificar riesgos que pueden afectar el éxito del proyecto y plantear planes de mitigación.
+**Objective:** Identify risks that may affect the success of the project and propose mitigation plans.
 
-| Riesgo | Descripción | Probabilidad | Impacto | Plan de Contingencia |
-|--------|-------------|-------------|--------|-----------------------|
-| Competencia con soluciones consolidadas (Power BI, Looker Studio) | Herramientas con fuerte posicionamiento en el mercado | Media | Alta | Diferenciación mediante facilidad de uso, lenguaje natural y foco en PyMEs |
-| Seguridad y privacidad de datos | Manejo de información sensible de clientes | Baja | Alta | Cifrado, políticas de acceso, almacenamiento seguro y cumplimiento normativo |
-| Incremento en costos de infraestructura cloud | El uso creciente puede aumentar costos | Media | Media | Escalamiento progresivo, optimización de procesamiento y uso eficiente de recursos |
-| Baja adopción inicial del producto | Riesgo de poca captación al inicio | Media | Alta | Estrategia freemium, campañas digitales y alianzas educativas/empresariales |
-| Dependencia de APIs externas de IA | Cambios de costo o disponibilidad de proveedores | Media | Media | Alternativas open-source, caché de resultados, optimización de llamadas |
+| Risk | Description | Probability | Impact | Contingency Plan |
+|------|-------------|-------------|--------|------------------|
+| Competition with consolidated solutions (Power BI, Looker Studio) | Tools with strong market positioning | Medium | High | Differentiation through ease of use, natural language, and focus on SMEs |
+| Data security and privacy | Handling of sensitive client information | Low | High | Encryption, access policies, secure storage, and regulatory compliance |
+| Increase in cloud infrastructure costs | Growing usage may increase costs | Medium | Medium | Progressive scaling, processing optimization, and efficient resource use |
+| Low initial product adoption | Risk of low adoption at the beginning | Medium | High | Freemium strategy, digital campaigns, and educational/business alliances |
+| Dependence on external AI APIs | Cost changes or provider availability | Medium | Medium | Open-source alternatives, result caching, and call optimization |
 
 ---
 
