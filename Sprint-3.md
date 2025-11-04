@@ -25,3 +25,24 @@
 
 ### Conclusion – Project Feasibility
 
+After evaluating the market, operating costs, and technical progress achieved, it is determined that **DataScope is technically, economically, and operationally feasible.**
+
+#### Key Elements
+
+- **Validated real market:** SMEs need to analyze information without depending on data experts.
+- **Differentiated value proposition:** natural language queries + simplicity + accessibility for non-technical users.
+- **Sustainable financial model:**
+  - Affordable monthly subscription
+  - Freemium model for early adoption
+  - Break-even point estimated in **month 9** of the first year
+- **Functional progress demonstrated:**
+  - Data upload
+  - AI processing
+  - Web interface in development
+- **Scalability potential:** dashboards, automated reports, external database connections.
+
+**Conclusion:** DataScope proves to be a feasible and scalable project, with high growth potential and the ability to deliver real value to the Latin American market.
+
+---
+
+
