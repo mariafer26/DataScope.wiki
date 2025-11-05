@@ -246,6 +246,8 @@ You can check the pipeline state on the master (principal) branch.
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/678b53ce-6562-4f8d-8e12-33392ff11ce6" />
 ---
 
+### Backlog
+[DataScope - Backlog](https://github.com/users/mariafer26/projects/4/views/2)
 
 ### Agreements Update
 - Weeklies Frequency: Every 15 days (Twice or Three a Month).
