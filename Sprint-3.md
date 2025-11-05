@@ -7,6 +7,7 @@
 2. [Usability testing](#usability-testing)
 3. [User manual](#user-manual)
 4. [Manual Functional Testing ](#manual-functional-testing)
+5. [Cloud Deployment](#cloud-deployment)
 ---
 
 ## 1. Updated Business Plan 
@@ -140,3 +141,59 @@ Manual validation from the web interface of key user-facing functionalities:
 
 #### Export
 - On `/analyze/<id>/`, click "Export PDF" and verify download
+
+## 5. Cloud Deployment
+
+### DataScope - Cloud Deployment
+
+### Introduction
+
+Deploying an application to the cloud allows it to be accessible to end-users over the Internet, providing scalability, availability, and accessibility without relying on local physical infrastructure. In this project, the **DataScope** application has been deployed to a public cloud using **Heroku**, a Platform as a Service (PaaS) solution ideal for Django web applications with PostgreSQL databases.
+
+## Deployment Platform: Heroku
+
+**Heroku** is a cloud platform that enables developers to deploy, manage, and scale applications easily. Key advantages include seamless integration with Git repositories, native support for Python and Django, built-in PostgreSQL support, and automatically managed runtime environments.
+
+## Deployment Process
+
+The **DataScope** application was deployed to Heroku following these steps:
+
+1. **Prepare the Local Project**  
+   Install the required packages (`gunicorn`, `dj-database-url`, `psycopg2-binary`, `whitenoise`) and configure the project settings to use PostgreSQL in production. Add a `Procfile` with the command to run the application and configure `settings.py` to include database settings, static files configuration, and Whitenoise for static file management.
+
+2. **Create the Heroku Application**  
+   Log in to Heroku and create a new application. Heroku automatically assigns a unique URL for the app.
+
+3. **Configure the Database**  
+   Add a PostgreSQL service to the Heroku app to store all application data in a cloud-managed relational database.
+
+4. **Set Environment Variables**  
+   Define essential environment variables such as `DJANGO_SECRET_KEY`, `DEBUG`, and `DISABLE_COLLECTSTATIC` to ensure proper operation in the cloud environment.
+
+5. **Run Database Migrations**  
+   Execute Django migrations on the Heroku server to create all necessary database tables.
+
+6. **Push the Project to Heroku**  
+   Commit all local changes and push the project to Heroku using Git. Heroku automatically detects the Python/Django project, installs dependencies, and starts the application.
+
+## Final Result
+
+After completing these steps, the **DataScope** application is fully deployed on Heroku’s cloud platform, connected to a PostgreSQL database, and accessible from any web browser.
+
+### Live App Link
+
+[[Access your public Heroku app link here]](https://rocky-everglades-82372-1d32dbcc097e.herokuapp.com/)
+
+### Evidences of Deployment on a public link
+![Imagen de WhatsApp 2025-11-05 a las 10 49 47_d455febd](https://github.com/user-attachments/assets/9c05845c-eab1-4ea4-a90b-1b70b9d24cf5)
+![Imagen de WhatsApp 2025-11-05 a las 10 50 27_90fbc7b4](https://github.com/user-attachments/assets/bf1f5feb-b745-48ac-b205-9e9da8774a7c)
+
+### Blockers: 
+Even though the entire app runs correctly and the LLM processes questions as expected, we encountered significant issues when attempting to migrate the SQLite database structure to PostgreSQL, which is required for deployment on Heroku.
+
+The main blocker arises because SQLite and PostgreSQL handle certain data types, constraints, and schema definitions differently. These incompatibilities caused errors during migrations and connection setup, preventing the app from using the PostgreSQL database properly in the production environment.
+
+We are currently reviewing the schema and migration files to ensure compatibility and avoid data type mismatches, missing primary keys, or unsupported syntax when switching from SQLite to PostgreSQL.
+
+
+--- 
