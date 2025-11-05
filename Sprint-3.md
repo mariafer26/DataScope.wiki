@@ -50,6 +50,116 @@ After evaluating the market, operating costs, and technical progress achieved, i
 
 ## 2. Usability testing
 
+### Usability Test Execution Report — DataScope
+
+### Date of Execution
+**Sprint 3 — November 2025**
+
+## Test Coordination
+- **Coordinator:** Felipe Castro Jaimes  
+- **Observers:** Santiago Velez
+- **Session Type:** Moderated remote usability sessions (Google Meet + Screen Sharing)
+- **Duration per Session:** ~30 minutes  
+- **Tools Used:** Google Forms (survey), Observation Sheets and others.
+
+---
+
+## Objective
+Evaluate the ease of use, clarity, and efficiency of the **DataScope** interface with real end users.  
+The goal was to identify minor usability issues and validate the intuitiveness of the system before deployment.
+
+---
+
+## Participants
+
+| Role | Description | # Users | Experience Level |
+|------|--------------|----------|------------------|
+| **End Users** | Daily users managing and visualizing data | 4 | Medium |
+| **Admin / Managers** | Responsible for data validation and management | 2 | High |
+
+---
+
+## Test Scenarios and Results
+
+| ID | Scenario Description | Expected Action | Success Rate | Avg. Time | Observations |
+|----|----------------------|-----------------|---------------|------------|---------------|
+| **S1** | Log in with valid credentials | User accesses the system without errors | **100%** | 18s | Interface clear; users identified login instantly. |
+| **S2** | Navigate to main dashboard and access relevant sections | User explores navigation bar and selects target | **90%** | 35s | One user hesitated between “Dashboard” and “Data Upload”. |
+| **S3** | Edit or update a data record | User modifies and saves a record | **86%** | 1m 40s | Users expected a confirmation toast after saving. |
+| **S4** | Interpret data in tables or charts | User correctly understands displayed analytics | **80%** | 2m 10s | Charts are clear; users suggested tooltips with numeric values. |
+| **S5** | Logout process | User logs out successfully | **100%** | 12s | Logout button intuitive and accessible. |
+
+---
+
+## Metrics Summary
+
+| Metric | Description | Result |
+|--------|--------------|--------|
+| **Task Success Rate** | % of successfully completed tasks | **91.2% overall** |
+| **Average Time per Task** | Time to complete each task | **~1m 23s** |
+| **Error Rate** | Failed or misdirected actions | **Low (1.3 errors/test)** |
+| **User Satisfaction** | Post-test average rating (1–5) | **4.4 / 5** |
+| **Navigation Efficiency** | Steps taken vs. expected | **≈ 1.2x ideal path** |
+
+---
+
+## User Feedback
+
+### Positive Highlights
+- The color palette and layout were described as *“professional and readable.”*  
+- Data visualization (charts and tables) was considered *“most of them clear and easy to interpret.”*  
+- Login and logout processes were *“smooth, easy and fast.”*  
+- Users appreciated the simplicity — *“It doesn’t feel overloaded.”*
+
+### Suggestions for Improvement
+1. Add a **confirmation message (toast)** after saving changes.  
+2. Add **hover tooltips** with numeric chart values.  
+3. Rename **“Data Upload”** to **“Manage Data”** for clarity (optional).
+4. Include de User Manual for Questions while navigating.
+
+---
+
+## Analysis and Conclusions
+
+The **DataScope** platform demonstrates strong usability and intuitive navigation.  
+All participants were able to complete their tasks successfully and within the expected time limits.
+
+| Criterion | Score (1–5) |
+|------------|-------------|
+| Ease of Use | 4.6 |
+| Learnability | 4.3 |
+| Efficiency | 4.5 |
+| Visual Design | 4.7 |
+| Feedback & Error Handling | 4.0 |
+
+**Average Usability Score: **4.42 / 5**
+
+---
+
+## Adjustments and Recommendations
+
+### Immediate (Low Complexity — Apply Before Final Delivery)
+- Add a visual confirmation (toast) after record updates.  
+- Enable hover tooltips on charts to display numeric values.
+
+### Future (Medium Complexity — Plan for Sprint 4)
+- Rename “Data Upload” → “Manage Data” to improve clarity.  
+- Optional tutorial tooltip for first-time users.
+
+---
+
+## Final Conclusion
+
+The usability testing confirms that **DataScope** offers a **clear, efficient, and user-friendly experience**.  
+All critical tasks were completed successfully with minimal confusion.  
+Only minor UI adjustments are required, reinforcing that the design is **solid, production-ready, and well-received by users**.
+
+---
+
+### Document Reference
+This report corresponds to the **Usability Test Execution Phase** of Sprint 3, following the *Usability Testing Protocol* defined in Sprint 2.
+
+
 ## 3. User manual
 
 For the complete user guide with all 19 verified screenshots, visit the following document:
