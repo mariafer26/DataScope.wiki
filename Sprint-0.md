@@ -423,7 +423,11 @@ All application data is stored in a **relational database system** such as **Pos
 
 ## 5. Interface Design
 ### 5.1 Prototype
-<img width="824" height="462" alt="image" src="https://github.com/user-attachments/assets/1b051a73-f6e7-45fa-ae1a-ab44360759b8" />
+<img width="1405" height="735" alt="image" src="https://github.com/user-attachments/assets/564112b9-740c-4173-9877-74a1a73c9fce" />
+<img width="873" height="721" alt="image" src="https://github.com/user-attachments/assets/22e04788-57b2-4c11-acf4-b78303fd3fd2" />
+<img width="1327" height="714" alt="image" src="https://github.com/user-attachments/assets/569e63a6-8381-4f84-965f-e8c9fe639986" />
+
+
 
 ### 5.2 Prototype Testing (Test Cases)
 
