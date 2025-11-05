@@ -51,6 +51,32 @@ After evaluating the market, operating costs, and technical progress achieved, i
 
 ## 3. User manual
 
+For the complete user guide with all 19 verified screenshots, visit the following document:
+
+[Open User Manual](https://github.com/mariafer26/DataScope/blob/master/docs/USER_MANUAL.md)
+
+### Summary of Contents
+
+The user manual covers all main features of **DataScope**, including:
+
+- User Registration and Login  
+- Password Recovery  
+- Dashboard Overview  
+- File Upload and Automatic Metrics  
+- External Database Connections  
+- Data Source Management  
+- AI Chat and Natural Language Queries  
+- Automatic Visualizations  
+- Favorites, History, and PDF Export  
+- Security, Responsiveness, and Troubleshooting  
+
+> Each section is illustrated with screenshots stored in `/docs/images/`.
+
+### How to Access
+You can also find the manual locally in your repository folder:  
+`docs/USER_MANUAL.md`
+
+
 ## 4. Manual Functional Testing
 ###  Scope
 
