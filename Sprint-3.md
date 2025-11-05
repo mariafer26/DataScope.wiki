@@ -197,3 +197,68 @@ We are currently reviewing the schema and migration files to ensure compatibilit
 
 
 --- 
+
+## Extras
+### Static Code Analysis Fixes
+From the extras we were able to fix some of the errors on the pipeline without including bandir for the check, took this solution because of the previous implementation with Flake and Black, also with code structure reviewing.
+You can check the pipeline state on the master (principal) branch.
+
+
+## Meetings Evidence
+
+### Weeklie: 12/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/6eeefbde-bbb8-4aae-86b0-ac727a3fe2b4" />
+---
+
+### Weeklie: 19/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/dfc3091c-b599-4e56-985b-6e9ae40f2c52" />
+---
+
+### Weeklie: 26/8/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/cad58547-f382-4bd7-89e1-06c9e67b705b" />
+---
+
+### Weeklie: 2/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/a5b92cea-2cbc-4801-b6ba-bc755652afdc" />
+---
+
+### Weeklie: 9/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/7833ad97-53ef-4076-bbeb-80fc202a3b15" />
+---
+
+### Weeklie: 16/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/e3063e37-f493-406a-9fec-53c865a2759e" />
+---
+
+### Weeklie: 14/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/f07c8e0f-8e11-4abe-aa64-13db874898b1" />
+---
+
+### Weeklie: 30/9/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/04092cf3-37d4-45d3-b085-183c1c6d4be5" />
+---
+
+### Weeklie: 14/10/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/589472b5-d26b-451d-8c36-afe4eca6c81e" />
+---
+
+### Weeklie: 28/10/2025
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/678b53ce-6562-4f8d-8e12-33392ff11ce6" />
+---
+
+
+### Agreements Update
+- Weeklies Frequency: Every 15 days (Twice or Three a Month).
+- Weeklies Schedule: Tuesday - 9:30AM.
+- Meetings and Communication: Teams, Outlook and WhatsApp Group.
+- Techonolgies: Defined on First and Second Meeting (Previously mentioned).
+
+### Sources and References
+* https://www.gartner.com/en/information-technology/glossary/dark-data
+* https://www.founderjar.com/big-data-statistics/
+* https://dataladder.com/es/el-impacto-de-la-mala-calidad-de-los-datos-riesgos-retos-y-soluciones/
+* https://chat.openai.com/
+* https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/
+* https://black.readthedocs.io/en/stable/
+* https://flake8.pycqa.org/en/latest/
+* https://bandit.readthedocs.io/en/latest/
