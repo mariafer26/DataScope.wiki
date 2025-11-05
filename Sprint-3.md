@@ -4,7 +4,9 @@
 1. [Updated Business Plan](#updated-business-plan)
    - [Risks and Contingencies](#risks-and-contingencies)
    - [Conclusion – Project Feasibility](#conclusion--project-feasibility)
-
+2. [Usability testing](#usability-testing)
+3. [User manual](#user-manual)
+4. [Manual Functional Testing ](#manual-functional-testing)
 ---
 
 ## 1. Updated Business Plan 
@@ -44,5 +46,11 @@ After evaluating the market, operating costs, and technical progress achieved, i
 **Conclusion:** DataScope proves to be a feasible and scalable project, with high growth potential and the ability to deliver real value to the Latin American market.
 
 ---
+
+## 2. Usability testing
+
+## 3. User manual
+
+## 4. Manual Functional Testing
 
 
