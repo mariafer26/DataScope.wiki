@@ -42,4 +42,7 @@
 
    6.1. [README and Code Repository](https://github.com/mariafer26/DataScope/tree/final)
 
+7. [Extras](#extras)
+   
+   7.1. [Meetings, Sources, and Extras - Sprint 3 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-3#extras)
 ---
