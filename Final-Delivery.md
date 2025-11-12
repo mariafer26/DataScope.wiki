@@ -2,9 +2,9 @@
 
 ## Table of Contents
 
-1. [Problem to Solve](#problem-to-solve)
+1. [Problem to Solve and Proposed Solution](#problem-to-solve)
 
-   1.1. [Go to section 3 in Wiki2](https://github.com/org/repo2/wiki/Setup-Guide#3-configuration-steps)
+   1.1. [Go to section 1 on the Sprint 0 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-0#11-problem-description-and-solution)
 
 2. [Explanation of the Proposed Solution](#explanation-of-the-proposed-solution)
 
