@@ -24,14 +24,22 @@
  
    4.1. [Usability Testing Planning - Sprint 2 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-2#2-usability-testing-protocol-1)
 
-   4.1. [User Usability Testing Results - Sprint 3 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-3#2-usability-testing)
+   4.2. [User Usability Testing Results - Sprint 3 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-3#2-usability-testing)
 
 5. [Conclusions and Business Plan Feasibility](#conclusions-and-business-plan-feasibility)
 
-   5.1. [Go to section 3 in Wiki2](https://github.com/org/repo2/wiki/Setup-Guide#3-configuration-steps)
+   5.1. [Business Description - Sprint 1 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-1#business-description)
 
-6. [Software Product](#software-product)
+   5.2. [Market Analysis - Sprint 1 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-1#3-market-analysis-1)
 
-   6.1. [Go to section 3 in Wiki2](https://github.com/org/repo2/wiki/Setup-Guide#3-configuration-steps)
+   5.3. [Updated Business Plan - Sprint 2 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-2#1-updated-business-plan-1)
+
+   5.4. [Business Risks - Sprint 3 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-3#risks-and-contingencies)
+
+   5.5. [Business Plan Conclusions - Sprint 3 Wiki](https://github.com/mariafer26/DataScope/wiki/Sprint-3#conclusion--project-feasibility)
+
+6. [Final Software Product](#final-software-product)
+
+   6.1. [README and Code Repository](https://github.com/mariafer26/DataScope/tree/final)
 
 ---
